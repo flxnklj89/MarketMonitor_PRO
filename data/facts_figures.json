@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:06:52.490190+00:00",
+  "generatedAt": "2026-11-29T22:35:42.787060+00:00",
   "meta": {
     "schemaVersion": "1.0",
     "sourceSummary": [
@@ -6112,6 +6112,23 @@
   },
   "news": [
     {
+      "title": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-11-29T14:55:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWTFoa1h1YXUtTU1YeTRNU0l0cm9kU1lDT1hHanJRUUNqTUhSUkVKalFIazZnT3NIUWNCRExTVWs0ZnRyU2lsWm0zVFlaMkYzaEctZUxZelEyYVZfeFBTbTFJaWFpckItYWthRlVOYS1oRVVQTkpNbkNWbnk5RnZ3NTl6S2wwT2htOGdKOUlYR0RFVXdXeVJ4bkJmQzlqZkw5VkNjeFQxSUgtNjBWaU5YdnBWX2ktOUNGZmhzd1oxaw?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
+      "assets": [
+        "Aktien",
+        "Sektoren",
+        "Gewinnschätzungen"
+      ]
+    },
+    {
       "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
       "source": "Yahoo Finance",
       "publishedAt": "2026-11-29T10:43:02+00:00",
@@ -6130,37 +6147,37 @@
       ]
     },
     {
-      "title": "China's State Council Pledges Market Stability; GF Securities Sees Sharply Higher Odds of A-Share Rebound Over Next Quarter",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-11-29T11:35:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1saDNmQ0FuN1JWdWdXbWE4MEhMNVk3dEZiT1lhNWw0VFAwQ0pFdnQzeXpUZmpvazloWTA4V0NmbmNYdDVNMkRtN1B4X0c3TmVIcjV0UnBGd3BPZmVSTzJWUjRrTkM5ZF83cEpjZjU2U1dpSDlTQ2c?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+      "source": "Bloomberg",
+      "publishedAt": "2026-11-29T22:03:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
       "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
+        "Aktien",
+        "Anleihen",
+        "Währungen"
       ]
     },
     {
-      "title": "China’s Cabinet Stresses Market Support in Rare Midday Statement",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-11-27T20:58:41+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "title": "Stock prices: State Council sends ‘national team’ into the race",
+      "source": "Table.Briefings",
+      "publishedAt": "2026-11-29T21:05:31+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlAwZWxtTFNMZ0dGeVk3enZVMWlPSkdjY1Fhd1lXdmtxOC1WWkxCR0U1aWQ2TkE3a28wdlo0TUluVmJ3eGVxQU0tczZTVDJDZXktcUNZbXJHdTM0NWhSQWU1U3JSd1Izb3hJV0w0aTU0MWxMZHJoQzBfenozcWtoMWI2ZVpubmlmZXJGZzBWUlhadVlaanI2ZEVn?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
       "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
+        "Aktien",
+        "Anleihen",
+        "Währungen"
       ]
     },
     {
@@ -6181,38 +6198,20 @@
       ]
     },
     {
-      "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests",
-      "source": "Reuters",
-      "publishedAt": "2026-11-27T11:02:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "title": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing",
+      "source": "Benzinga",
+      "publishedAt": "2026-11-29T20:50:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdndpQ3M1d3EyMWp2NGFEN2Z1clREcS1jWDJyR19uWjFsZUxvd2NYYjl3R0pRNXBJV0RyZklPSjFZRXdGU2hnRl9WdHh4T01TX3ZHTllpUG5fNkNmZXY0OF92YkdhTEpIcXNsbVpNZXJwdk9oRklRTzVFRHM5cEpvbTN5b3FrZnBwZnZEZVhvb0QwOXVjTUw0ZWtVdk01dXJ3LWQ1UnVrSmhncVNCRjhYNC1ibHB3NExJclVGdHJFTFQ5RlJoQi01MmdlUmt2UDlxdWhUdWxjT3NOYXpmTUFvRnZneVk?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
       "assets": [
-        "Staatsanleihen",
         "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "Gold and Silver Jump as Beijing Vows to Support China's Stock Market",
-      "source": "BullionVault",
-      "publishedAt": "2026-11-27T21:53:29+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3QtQ1Q0VTFYTUJFQW81NW5aY3gyYkNPLXNaVVBjWkdZb3MydlIyZzUwT2Z6MFZzem95WDdpcmRIeV9id0p6OThfWUVYc3NSRXMtU3BwT1dkd2FEeHF6YlBoRlhLMEdPeEU4aG8wRzRvTUhjcFBJb19HUlZHRzFjQnQwZkdRVVVZQ3NpY21BUnVWVnYt?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
+        "Sektoren",
+        "Gewinnschätzungen"
       ]
     }
   ]
