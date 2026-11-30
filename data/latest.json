@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T07:29:38.536936+00:00",
+  "fetchedAt": "2026-11-30T21:01:29.156880+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -28,7 +28,7 @@
     },
     "fedRate": {
       "value": 3.88,
-      "date": "2026-11-25",
+      "date": "2026-11-27",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate",
@@ -66,10 +66,10 @@
       }
     },
     "sp500": {
-      "ytd": 4.73,
+      "ytd": 6.4,
       "first": 6858.47,
-      "latest": 7182.78,
-      "date": "2026-11-25",
+      "latest": 7297.49,
+      "date": "2026-11-27",
       "cadence": "daily",
       "series": "SP500",
       "uiLabel": "S&P 500 seit Jahresbeginn",
@@ -96,13 +96,13 @@
       "confidence": "low"
     },
     "tradeStress": {
-      "value": 47,
+      "value": 40,
       "label": "Erhöht",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 26.8,
+        "vix": 23.81,
         "brent": 91.8,
         "eurusd": 1.0981,
         "us10y": 4.85
@@ -127,7 +127,7 @@
       "name": "Europa",
       "score": 56.0,
       "label": "Beobachten",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
@@ -140,7 +140,7 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.5,
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
@@ -221,18 +221,18 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7182.78,
-      "chg": -18.31,
-      "chgPct": -0.25,
+      "val": 7297.49,
+      "chg": 114.71,
+      "chgPct": 1.6,
       "unit": "",
       "dec": 2
     },
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 26.8,
-      "chg": -1.49,
-      "chgPct": -5.27,
+      "val": 23.81,
+      "chg": -2.99,
+      "chgPct": -11.16,
       "unit": "",
       "dec": 2
     },
@@ -6938,6 +6938,10 @@
       },
       {
         "date": "2026-11-25",
+        "value": 3.88
+      },
+      {
+        "date": "2026-11-27",
         "value": 3.88
       }
     ],
@@ -13671,6 +13675,10 @@
       {
         "date": "2026-11-25",
         "value": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "value": 7297.49
       }
     ],
     "sentiment": [
@@ -20599,49 +20607,37 @@
       {
         "date": "2026-11-26",
         "value": 47
+      },
+      {
+        "date": "2026-11-27",
+        "value": 40
       }
     ]
   },
   "news": [
     {
-      "title": "What is China’s ’national team’ and can it stop the stock market slide? By Reuters",
-      "source": "Investing.com",
-      "publishedAt": "2026-11-30T05:50:35+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWmtTUlF2T0szMTFPRkFHeVk1bVdndzVqaFZZb2o1RHAwdEFyLVZaQUNScVZDZ3dPbGdxTzNIcThkZlBPeFZRUVhuRlZKdEpPV1JvNnlwbkVMOHFiamdBdW03V1ZnTVl1MTZBUXloRGNLZGxBN0NzRzBXSDN5UjNTSDBWU29KTGdQeUJaTlVJWXBqNm10Qmh5Q25jdk5MbmxHN3Rka0gxdTFDVkdueUl6dE9pUnZpZHNBbzVr?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "title": "What a wobbling stock market means for Fed rate hikes",
+      "source": "Axios",
+      "publishedAt": "2026-11-30T17:49:30+00:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
       "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
       ]
     },
     {
-      "title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
-      "source": "WSJ",
-      "publishedAt": "2026-11-30T06:01:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhHNnI0T1N0SmhVZTBjb3hvTmREMmtxQ3VEa0R2cDJfWC1pdUlCNWJHTUoyWWdFZHM2SEZHWWY2WHpCdENKNWh4MThaZGlIby14ai01c3l3a3VzVjhySHBhNlgzZEZIQW1xZXY4X1lRMmtCYnl4WXBxM3JXWFF4M21nbFlFaHNscWpod24wRXdVbU1pVTh5bXYtdTA3TDVMamxHMkh2WUh3QQ?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap",
-      "source": "Bloomberg",
-      "publishedAt": "2026-11-30T05:04:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+      "title": "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’",
+      "source": "Fortune",
+      "publishedAt": "2026-11-30T17:09:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWdvNGtYd3puN1ZybTNHQjVSY2lfbkxudTItcWJtT0pqSUw0NUJ0c2ZKRUtkb084eWlBYk9xbmpvZ3I2b3RrSG0tdTlBaWUxMDM1MVlabXUteFRXYThMdmRmN2x3alFVZmg3dE9PcXRWX0swczZtZmVONWxlaTNJbHl3NGU1WDJncHBwRnladnFHYnlodlExRzloY0JaQjk2Vmlhakp1Vm1fUkgxX01rMFVTdFpBVE9tSUE?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
@@ -20655,10 +20651,44 @@
       ]
     },
     {
-      "title": "BOJ chief signals strong chance of December rate hike",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T01:26:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
+      "title": "Why Has the US Stock Market Gotten so Volatile?",
+      "source": "Morningstar",
+      "publishedAt": "2026-11-30T09:38:57+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDNma1ZNZE1BS2gzTlVsVVN4QVZITURrNmtUZDVLbEg2X3RLdElRUjlfVzdwVmd3bDFJbUwyRWVBUER5WVhwMl9FdzlWek9xUVp4UmFEZ3JSWHBCdzVHdTVnWl9jTDhDcExFWE5SZTRFbU5KMUpSd3N6b3pPZ1MwenlkN0ZSUzZmTDJDdjhiV3U?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "Rising tech stocks help Wall Street trim its big November loss",
+      "source": "LancasterOnline",
+      "publishedAt": "2026-11-30T19:15:27+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2pPb0lGRWh0d2JaNzVobWM1bk00bW4yTUpvV3Z2N3BsYVZIOTJkVUZ2STRSd21aaWdSTW9IX0lOSzdMY09kbkxtUHZLY0pqeWVDdW9nMEF5Ti1STS1pQWowUTVhakt4ejE5YlhPdXRqTzhQU0RDS2FFMHdMUS1UR3BtRTlGRVNkS242OXEwbGVSeHZaZ0E3aWg1RXIzRU82b1d0aGVzeExneUk3WWpfTFQtVVJtUjdTRjF6Qk5XcEUzT0JPcVptbnhndXA4djExeDlJUW1nYnA5ZllPcGE4aVYwcjk5enZqX05laA?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-11-30T15:05:43+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20673,28 +20703,10 @@
       ]
     },
     {
-      "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors.",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-11-29T21:05:02+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHBZbzlzaFcyZVVBRVJ1cTB5eVlkbjd5c1l5dE4wZGRIUm5NWkgxdm1obGpRWVdUZzlMVnE2QnA4cDRBWERDQzBvbnVMRFBBZkhxZGxiSlF1OGpfTlh6VmgyQ0o0WE1GTjY1N01LdWkyZGtNd21nSHV2LVN0ZEFSeGVwSDFGSE9rMUFDMlRMU0JXbHpYYkY3NVB1VDlJOG5a?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "China to Give Greater Role to State-Backed Funds to Steady Capital Market",
-      "source": "Yicai Global",
-      "publishedAt": "2026-11-30T05:28:17+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFZTTnotbDZReURqNXZjOThWWGtlOGxnSjFqS2hEcmN5ZXZPVGVMWFhxbDU2bnlIMHJLdzBUWEJyWmsyRWZuYXB1UlNkQUc4c3dTVlJHRWgzRHRGaDRSNHN0T1pqamxxdURlckhiTVc1bVlaUXBxdFQxT1Y1b0FBVkhxdzVVSV9nZ1pDWVVzM2xRRTVXV2NDQlQ1eVdPU1dzQTdpN3dORno3QQ?oc=5",
+      "title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
+      "source": "WSJ",
+      "publishedAt": "2026-11-30T06:01:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhHNnI0T1N0SmhVZTBjb3hvTmREMmtxQ3VEa0R2cDJfWC1pdUlCNWJHTUoyWWdFZHM2SEZHWWY2WHpCdENKNWh4MThaZGlIby14ai01c3l3a3VzVjhySHBhNlgzZEZIQW1xZXY4X1lRMmtCYnl4WXBxM3JXWFF4M21nbFlFaHNscWpod24wRXdVbU1pVTh5bXYtdTA3TDVMamxHMkh2WUh3QQ?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -20758,7 +20770,7 @@
     {
       "id": "A",
       "title": "Basisszenario: stabile Marktphase",
-      "probability": 46,
+      "probability": 49,
       "summary": "Wachstum bleibt grundsätzlich intakt, während Belastungsfaktoren überschaubar bleiben.",
       "supportedBy": [
         "Rezessionsrisiko wirkt noch nicht dominant",
@@ -20774,7 +20786,7 @@
     {
       "id": "B",
       "title": "Zwischenszenario: erhöhte Vorsicht",
-      "probability": 30,
+      "probability": 29,
       "summary": "Das Umfeld wird anspruchsvoller. Stresssignale nehmen zu, ohne bereits ein klares Eskalationsbild zu erzeugen.",
       "supportedBy": [
         "Marktstress ist sichtbar erhöht",
@@ -20790,29 +20802,27 @@
     {
       "id": "C",
       "title": "Stressszenario: defensivere Marktphase",
-      "probability": 24,
+      "probability": 22,
       "summary": "Mehrere belastende Signale greifen gleichzeitig ineinander und erhöhen die Wahrscheinlichkeit einer klaren Risk-off-Phase.",
-      "supportedBy": [
-        "Stressindikatoren senden ein klareres Warnsignal"
-      ],
+      "supportedBy": [],
       "probabilityChange": {
-        "direction": "up",
-        "label": "steigt",
-        "reason": "Die Wahrscheinlichkeit steigt, weil Stress, Konjunkturrisiko und Marktverhalten gleichzeitig schlechter werden."
+        "direction": "stable",
+        "label": "stabil",
+        "reason": "Die Wahrscheinlichkeit bleibt stabil, weil die Belastung zwar sichtbar ist, aber nicht klar weiter eskaliert."
       },
       "investorMeaning": "Für Anleger wäre dieses Bild ein Hinweis auf erhöhte emotionale Disziplin und vorsichtigere Interpretation von Risiken."
     }
   ],
   "hero": {
     "phase": {
-      "label": "Defensivere Haltung sinnvoll",
-      "score": 47.0,
-      "summary": "Die Belastung ist breiter sichtbar. Einzelne Warnsignale greifen spürbar ineinander.",
-      "interpretation": "Der Monitor signalisiert ein zunehmend anspruchsvolles Umfeld.",
-      "actionMatrixKey": "defensive"
+      "label": "Erhöhte Vorsicht",
+      "score": 40.0,
+      "summary": "Das Gesamtbild bleibt geordnet, zeigt aber mehr Spannungen als in einer ruhigen Normalphase.",
+      "interpretation": "Der Fokus verschiebt sich von Routine hin zu erhöhter Aufmerksamkeit.",
+      "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-11-30T07:29:38.536936+00:00",
+      "dataAsOf": "2026-11-30T21:01:29.156880+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
