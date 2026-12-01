@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T21:01:29.156880+00:00",
+  "fetchedAt": "2026-12-01T15:23:24.331009+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -27,8 +27,8 @@
       "confidence": "medium"
     },
     "fedRate": {
-      "value": 3.88,
-      "date": "2026-11-27",
+      "value": 3.89,
+      "date": "2026-11-30",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate",
@@ -42,8 +42,8 @@
       "confidence": "high"
     },
     "recProb": {
-      "value": 0.4,
-      "date": "2026-09-01",
+      "value": 1.2,
+      "date": "2026-10-01",
       "cadence": "monthly",
       "series": "RECPROUSM156N",
       "fastProxy": {
@@ -66,10 +66,10 @@
       }
     },
     "sp500": {
-      "ytd": 6.4,
+      "ytd": 7.09,
       "first": 6858.47,
-      "latest": 7297.49,
-      "date": "2026-11-27",
+      "latest": 7344.73,
+      "date": "2026-11-30",
       "cadence": "daily",
       "series": "SP500",
       "uiLabel": "S&P 500 seit Jahresbeginn",
@@ -98,14 +98,14 @@
     "tradeStress": {
       "value": 40,
       "label": "Erhöht",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 23.81,
+        "vix": 21.96,
         "brent": 91.8,
-        "eurusd": 1.0981,
-        "us10y": 4.85
+        "eurusd": 1.0894,
+        "us10y": 4.94
       },
       "uiLabel": "Marktstress",
       "shortText": "Verdichteter Stressmesser aus Markt- und Preisvariablen.",
@@ -120,14 +120,14 @@
   "globalComposite": {
     "value": 44.3,
     "label": "Beobachten",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   "regions": {
     "europe": {
       "name": "Europa",
       "score": 56.0,
       "label": "Beobachten",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
@@ -140,15 +140,15 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.5,
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
       },
       "fx": {
         "label": "EUR/USD",
-        "value": 1.0981,
-        "date": "2026-11-20",
+        "value": 1.0894,
+        "date": "2026-11-23",
         "unit": "",
         "cadence": "daily",
         "series": "DEXUSEU"
@@ -158,7 +158,7 @@
       "name": "Japan",
       "score": 44.0,
       "label": "Beobachten",
-      "date": "2026-11-20",
+      "date": "2026-11-23",
       "summary": "Japan wird über Wachstum, Preisbild und Yen-Stärke gelesen. Ein schwacher Yen kann globalen Stress und importierten Preisauftrieb verstärken.",
       "driverText": "Japan wird über Wachstum, Preisbild und Yen-Stärke gelesen. Ein schwacher Yen kann globalen Stress und importierten Preisauftrieb verstärken.",
       "inflation": {
@@ -178,8 +178,8 @@
       },
       "fx": {
         "label": "JPY pro USD",
-        "value": 158.76,
-        "date": "2026-11-20",
+        "value": 159.28,
+        "date": "2026-11-23",
         "unit": "",
         "cadence": "daily",
         "series": "DEXJPUS"
@@ -189,7 +189,7 @@
       "name": "China",
       "score": 33.0,
       "label": "Stabil",
-      "date": "2026-11-20",
+      "date": "2026-11-23",
       "summary": "China wird hier über Wachstum, Preisbild und Yuan-Stärke gelesen. Schwächeres Wachstum oder sehr niedriger Preisauftrieb können globalen Industrie- und Rohstoffdruck verstärken.",
       "driverText": "China wird hier über Wachstum, Preisbild und Yuan-Stärke gelesen. Schwächeres Wachstum oder sehr niedriger Preisauftrieb können globalen Industrie- und Rohstoffdruck verstärken.",
       "inflation": {
@@ -209,8 +209,8 @@
       },
       "fx": {
         "label": "CNY pro USD",
-        "value": 6.677,
-        "date": "2026-11-20",
+        "value": 6.6643,
+        "date": "2026-11-23",
         "unit": "",
         "cadence": "daily",
         "series": "DEXCHUS"
@@ -221,18 +221,18 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7297.49,
-      "chg": 114.71,
-      "chgPct": 1.6,
+      "val": 7344.73,
+      "chg": 47.24,
+      "chgPct": 0.65,
       "unit": "",
       "dec": 2
     },
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 23.81,
-      "chg": -2.99,
-      "chgPct": -11.16,
+      "val": 21.96,
+      "chg": -1.85,
+      "chgPct": -7.77,
       "unit": "",
       "dec": 2
     },
@@ -248,18 +248,18 @@
     {
       "label": "US 10Y",
       "icon": "📉",
-      "val": 4.85,
-      "chg": -0.06,
-      "chgPct": -1.22,
+      "val": 4.94,
+      "chg": 0.09,
+      "chgPct": 1.86,
       "unit": "%",
       "dec": 2
     },
     {
       "label": "EUR/USD",
       "icon": "💱",
-      "val": 1.0981,
-      "chg": 0.0,
-      "chgPct": 0.0,
+      "val": 1.0894,
+      "chg": -0.0087,
+      "chgPct": -0.79,
       "unit": "",
       "dec": 4
     }
@@ -932,10 +932,6 @@
       }
     ],
     "fedRate": [
-      {
-        "date": "2020-12-01",
-        "value": 0.09
-      },
       {
         "date": "2020-12-02",
         "value": 0.09
@@ -6943,6 +6939,10 @@
       {
         "date": "2026-11-27",
         "value": 3.88
+      },
+      {
+        "date": "2026-11-30",
+        "value": 3.89
       }
     ],
     "recProb": [
@@ -6952,7 +6952,7 @@
       },
       {
         "date": "2012-01-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2012-02-01",
@@ -6960,7 +6960,7 @@
       },
       {
         "date": "2012-03-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2012-04-01",
@@ -6968,7 +6968,7 @@
       },
       {
         "date": "2012-05-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2012-06-01",
@@ -6976,7 +6976,7 @@
       },
       {
         "date": "2012-07-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2012-08-01",
@@ -7000,7 +7000,7 @@
       },
       {
         "date": "2013-01-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2013-02-01",
@@ -7008,7 +7008,7 @@
       },
       {
         "date": "2013-03-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2013-04-01",
@@ -7028,7 +7028,7 @@
       },
       {
         "date": "2013-08-01",
-        "value": 0.0
+        "value": 0.1
       },
       {
         "date": "2013-09-01",
@@ -7040,11 +7040,11 @@
       },
       {
         "date": "2013-11-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2013-12-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2014-01-01",
@@ -7068,11 +7068,11 @@
       },
       {
         "date": "2014-06-01",
-        "value": 0.0
+        "value": 0.1
       },
       {
         "date": "2014-07-01",
-        "value": 0.0
+        "value": 0.1
       },
       {
         "date": "2014-08-01",
@@ -7084,11 +7084,11 @@
       },
       {
         "date": "2014-10-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2014-11-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2014-12-01",
@@ -7096,67 +7096,67 @@
       },
       {
         "date": "2015-01-01",
-        "value": 1.5
+        "value": 1.3
       },
       {
         "date": "2015-02-01",
-        "value": 2.1
+        "value": 1.8
       },
       {
         "date": "2015-03-01",
-        "value": 1.9
-      },
-      {
-        "date": "2015-04-01",
-        "value": 1.5
-      },
-      {
-        "date": "2015-05-01",
-        "value": 1.6
-      },
-      {
-        "date": "2015-06-01",
-        "value": 1.5
-      },
-      {
-        "date": "2015-07-01",
-        "value": 1.1
-      },
-      {
-        "date": "2015-08-01",
-        "value": 1.5
-      },
-      {
-        "date": "2015-09-01",
-        "value": 1.4
-      },
-      {
-        "date": "2015-10-01",
         "value": 1.7
       },
       {
+        "date": "2015-04-01",
+        "value": 1.2
+      },
+      {
+        "date": "2015-05-01",
+        "value": 1.2
+      },
+      {
+        "date": "2015-06-01",
+        "value": 1.1
+      },
+      {
+        "date": "2015-07-01",
+        "value": 0.7
+      },
+      {
+        "date": "2015-08-01",
+        "value": 0.8
+      },
+      {
+        "date": "2015-09-01",
+        "value": 1.0
+      },
+      {
+        "date": "2015-10-01",
+        "value": 1.5
+      },
+      {
         "date": "2015-11-01",
-        "value": 1.9
+        "value": 2.0
       },
       {
         "date": "2015-12-01",
-        "value": 1.6
+        "value": 1.3
       },
       {
         "date": "2016-01-01",
-        "value": 1.2
+        "value": 1.0
       },
       {
         "date": "2016-02-01",
-        "value": 1.4
+        "value": 1.3
       },
       {
         "date": "2016-03-01",
-        "value": 1.2
+        "value": 1.1
       },
       {
         "date": "2016-04-01",
-        "value": 0.8
+        "value": 0.7
       },
       {
         "date": "2016-05-01",
@@ -7168,7 +7168,7 @@
       },
       {
         "date": "2016-07-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2016-08-01",
@@ -7176,23 +7176,23 @@
       },
       {
         "date": "2016-09-01",
-        "value": 0.1
+        "value": 0.3
       },
       {
         "date": "2016-10-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2016-11-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2016-12-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2017-01-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2017-02-01",
@@ -7200,7 +7200,7 @@
       },
       {
         "date": "2017-03-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2017-04-01",
@@ -7216,11 +7216,11 @@
       },
       {
         "date": "2017-07-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2017-08-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2017-09-01",
@@ -7240,7 +7240,7 @@
       },
       {
         "date": "2018-01-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2018-02-01",
@@ -7248,7 +7248,7 @@
       },
       {
         "date": "2018-03-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2018-04-01",
@@ -7256,11 +7256,11 @@
       },
       {
         "date": "2018-05-01",
-        "value": 0.4
+        "value": 0.3
       },
       {
         "date": "2018-06-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2018-07-01",
@@ -7276,39 +7276,39 @@
       },
       {
         "date": "2018-10-01",
-        "value": 0.2
+        "value": 0.4
       },
       {
         "date": "2018-11-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2018-12-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2019-01-01",
-        "value": 1.7
+        "value": 1.4
       },
       {
         "date": "2019-02-01",
-        "value": 1.9
+        "value": 2.0
       },
       {
         "date": "2019-03-01",
-        "value": 1.5
+        "value": 1.1
       },
       {
         "date": "2019-04-01",
-        "value": 1.5
+        "value": 1.2
       },
       {
         "date": "2019-05-01",
-        "value": 1.0
+        "value": 0.8
       },
       {
         "date": "2019-06-01",
-        "value": 0.7
+        "value": 0.6
       },
       {
         "date": "2019-07-01",
@@ -7320,23 +7320,23 @@
       },
       {
         "date": "2019-09-01",
-        "value": 1.6
+        "value": 1.3
       },
       {
         "date": "2019-10-01",
-        "value": 2.6
+        "value": 2.0
       },
       {
         "date": "2019-11-01",
-        "value": 1.0
+        "value": 0.8
       },
       {
         "date": "2019-12-01",
-        "value": 1.1
+        "value": 0.8
       },
       {
         "date": "2020-01-01",
-        "value": 0.6
+        "value": 0.5
       },
       {
         "date": "2020-02-01",
@@ -7352,7 +7352,7 @@
       },
       {
         "date": "2020-05-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2020-06-01",
@@ -7360,7 +7360,7 @@
       },
       {
         "date": "2020-07-01",
-        "value": 0.0
+        "value": 0.1
       },
       {
         "date": "2020-08-01",
@@ -7368,11 +7368,11 @@
       },
       {
         "date": "2020-09-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2020-10-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2020-11-01",
@@ -7380,7 +7380,7 @@
       },
       {
         "date": "2020-12-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2021-01-01",
@@ -7396,11 +7396,11 @@
       },
       {
         "date": "2021-04-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2021-05-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2021-06-01",
@@ -7408,11 +7408,11 @@
       },
       {
         "date": "2021-07-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2021-08-01",
-        "value": 1.2
+        "value": 1.3
       },
       {
         "date": "2021-09-01",
@@ -7432,7 +7432,7 @@
       },
       {
         "date": "2022-01-01",
-        "value": 0.7
+        "value": 0.5
       },
       {
         "date": "2022-02-01",
@@ -7440,7 +7440,7 @@
       },
       {
         "date": "2022-03-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2022-04-01",
@@ -7448,7 +7448,7 @@
       },
       {
         "date": "2022-05-01",
-        "value": 0.6
+        "value": 0.7
       },
       {
         "date": "2022-06-01",
@@ -7456,11 +7456,11 @@
       },
       {
         "date": "2022-07-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2022-08-01",
-        "value": 0.2
+        "value": 0.4
       },
       {
         "date": "2022-09-01",
@@ -7468,15 +7468,15 @@
       },
       {
         "date": "2022-10-01",
-        "value": 0.6
+        "value": 0.5
       },
       {
         "date": "2022-11-01",
-        "value": 1.1
+        "value": 0.9
       },
       {
         "date": "2022-12-01",
-        "value": 1.2
+        "value": 1.1
       },
       {
         "date": "2023-01-01",
@@ -7484,7 +7484,7 @@
       },
       {
         "date": "2023-02-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2023-03-01",
@@ -7492,7 +7492,7 @@
       },
       {
         "date": "2023-04-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2023-05-01",
@@ -7500,47 +7500,47 @@
       },
       {
         "date": "2023-06-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2023-07-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2023-08-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2023-09-01",
-        "value": 0.3
+        "value": 0.2
       },
       {
         "date": "2023-10-01",
-        "value": 0.5
+        "value": 0.1
       },
       {
         "date": "2023-11-01",
-        "value": 0.3
+        "value": 0.1
       },
       {
         "date": "2023-12-01",
-        "value": 0.9
+        "value": 0.5
       },
       {
         "date": "2024-01-01",
-        "value": 2.6
+        "value": 1.6
       },
       {
         "date": "2024-02-01",
-        "value": 0.4
-      },
-      {
-        "date": "2024-03-01",
         "value": 0.3
       },
       {
+        "date": "2024-03-01",
+        "value": 0.2
+      },
+      {
         "date": "2024-04-01",
-        "value": 0.4
+        "value": 0.2
       },
       {
         "date": "2024-05-01",
@@ -7548,15 +7548,15 @@
       },
       {
         "date": "2024-06-01",
-        "value": 0.4
+        "value": 0.1
       },
       {
         "date": "2024-07-01",
-        "value": 0.7
+        "value": 0.6
       },
       {
         "date": "2024-08-01",
-        "value": 0.4
+        "value": 0.3
       },
       {
         "date": "2024-09-01",
@@ -7564,19 +7564,19 @@
       },
       {
         "date": "2024-10-01",
-        "value": 0.4
+        "value": 0.3
       },
       {
         "date": "2024-11-01",
-        "value": 0.2
-      },
-      {
-        "date": "2024-12-01",
         "value": 0.1
       },
       {
+        "date": "2024-12-01",
+        "value": 0.0
+      },
+      {
         "date": "2025-01-01",
-        "value": 0.5
+        "value": 0.3
       },
       {
         "date": "2025-02-01",
@@ -7588,11 +7588,11 @@
       },
       {
         "date": "2025-04-01",
-        "value": 0.2
+        "value": 0.3
       },
       {
         "date": "2025-05-01",
-        "value": 0.3
+        "value": 0.5
       },
       {
         "date": "2025-06-01",
@@ -7604,23 +7604,23 @@
       },
       {
         "date": "2025-08-01",
-        "value": 0.5
+        "value": 0.6
       },
       {
         "date": "2025-09-01",
-        "value": 0.6
+        "value": 0.5
       },
       {
         "date": "2025-10-01",
-        "value": 0.6
+        "value": 0.7
       },
       {
         "date": "2025-11-01",
-        "value": 0.3
+        "value": 0.4
       },
       {
         "date": "2025-12-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2026-01-01",
@@ -7628,11 +7628,11 @@
       },
       {
         "date": "2026-02-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2026-03-01",
-        "value": 0.1
+        "value": 0.0
       },
       {
         "date": "2026-04-01",
@@ -7640,7 +7640,7 @@
       },
       {
         "date": "2026-05-01",
-        "value": 0.1
+        "value": 0.2
       },
       {
         "date": "2026-06-01",
@@ -7652,18 +7652,18 @@
       },
       {
         "date": "2026-08-01",
-        "value": 0.2
+        "value": 0.1
       },
       {
         "date": "2026-09-01",
-        "value": 0.4
+        "value": 0.2
+      },
+      {
+        "date": "2026-10-01",
+        "value": 1.2
       }
     ],
     "sp500": [
-      {
-        "date": "2020-12-01",
-        "value": 3662.45
-      },
       {
         "date": "2020-12-02",
         "value": 3669.01
@@ -13679,6 +13679,10 @@
       {
         "date": "2026-11-27",
         "value": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "value": 7344.73
       }
     ],
     "sentiment": [
@@ -14400,10 +14404,6 @@
       }
     ],
     "tradeStress": [
-      {
-        "date": "2020-12-01",
-        "value": 15
-      },
       {
         "date": "2020-12-02",
         "value": 15
@@ -20611,102 +20611,19 @@
       {
         "date": "2026-11-27",
         "value": 40
+      },
+      {
+        "date": "2026-11-30",
+        "value": 40
       }
     ]
   },
   "news": [
     {
-      "title": "What a wobbling stock market means for Fed rate hikes",
-      "source": "Axios",
-      "publishedAt": "2026-11-30T17:49:30+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’",
-      "source": "Fortune",
-      "publishedAt": "2026-11-30T17:09:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWdvNGtYd3puN1ZybTNHQjVSY2lfbkxudTItcWJtT0pqSUw0NUJ0c2ZKRUtkb084eWlBYk9xbmpvZ3I2b3RrSG0tdTlBaWUxMDM1MVlabXUteFRXYThMdmRmN2x3alFVZmg3dE9PcXRWX0swczZtZmVONWxlaTNJbHl3NGU1WDJncHBwRnladnFHYnlodlExRzloY0JaQjk2Vmlhakp1Vm1fUkgxX01rMFVTdFpBVE9tSUE?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Why Has the US Stock Market Gotten so Volatile?",
-      "source": "Morningstar",
-      "publishedAt": "2026-11-30T09:38:57+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDNma1ZNZE1BS2gzTlVsVVN4QVZITURrNmtUZDVLbEg2X3RLdElRUjlfVzdwVmd3bDFJbUwyRWVBUER5WVhwMl9FdzlWek9xUVp4UmFEZ3JSWHBCdzVHdTVnWl9jTDhDcExFWE5SZTRFbU5KMUpSd3N6b3pPZ1MwenlkN0ZSUzZmTDJDdjhiV3U?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Rising tech stocks help Wall Street trim its big November loss",
-      "source": "LancasterOnline",
-      "publishedAt": "2026-11-30T19:15:27+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2pPb0lGRWh0d2JaNzVobWM1bk00bW4yTUpvV3Z2N3BsYVZIOTJkVUZ2STRSd21aaWdSTW9IX0lOSzdMY09kbkxtUHZLY0pqeWVDdW9nMEF5Ti1STS1pQWowUTVhakt4ejE5YlhPdXRqTzhQU0RDS2FFMHdMUS1UR3BtRTlGRVNkS242OXEwbGVSeHZaZ0E3aWg1RXIzRU82b1d0aGVzeExneUk3WWpfTFQtVVJtUjdTRjF6Qk5XcEUzT0JPcVptbnhndXA4djExeDlJUW1nYnA5ZllPcGE4aVYwcjk5enZqX05laA?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
+      "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
       "source": "Bloomberg.com",
-      "publishedAt": "2026-11-30T15:05:43+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
-      "source": "WSJ",
-      "publishedAt": "2026-11-30T06:01:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhHNnI0T1N0SmhVZTBjb3hvTmREMmtxQ3VEa0R2cDJfWC1pdUlCNWJHTUoyWWdFZHM2SEZHWWY2WHpCdENKNWh4MThaZGlIby14ai01c3l3a3VzVjhySHBhNlgzZEZIQW1xZXY4X1lRMmtCYnl4WXBxM3JXWFF4M21nbFlFaHNscWpod24wRXdVbU1pVTh5bXYtdTA3TDVMamxHMkh2WUh3QQ?oc=5",
+      "publishedAt": "2026-12-01T09:30:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjM0Q2RNRVVWM2lIRWJBSWVXWHpNZFNlVXFPYkw3MjhCbUdwbVpYaTF0RjZpbUJNczVIQlBjdWtQUFdsanR1VGcxZGFxcDRzUXFSZWczU29NUGdRUTdhZlo3Nm5vbU1Pa2o5TnBMa1hZcjlxUEJxTzBkRjBFZ093c3dnbkdtd2tfMlpncXJFSU15NHpBTkZjU2FPX1pmTVlpLUFka1BJV0dQdHRRZ2FfalNsaGNRQQ?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -20717,6 +20634,91 @@
         "Weltaktien",
         "Währungen",
         "Rohstoffe"
+      ]
+    },
+    {
+      "title": "World stocks kick off December with gains, dollar eases",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T13:37:57+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "MU Stock: China Claims More of the Memory Market. What That Means for Micron.",
+      "source": "Barron's",
+      "publishedAt": "2026-12-01T15:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTE2OVctNTRHTUQzOFF6c1BycngxbTlzNGpUVFRtQmhjUVhXZWp5eHVVNWRTbUE2ODZVZ3ZjVEdIT1RqNmFVenRTQW5yS3lYS2tjdE11QmZQa3JFWjJENWRsWkFwLWJkT3o3TG5DZTZZYzF2N18yNmtoZ2w3TjhwM0NXby1MUQ?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Xi Jinping Has Made His Government Afraid to Govern",
+      "source": "WSJ",
+      "publishedAt": "2026-12-01T15:10:30+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGhocDBPcnh5alJQUTkzNC1wRWJuOUFpUWQzeEt1XzBydTAyNmpfV2NrNHdvZDZHMTh2eWRIWjBWaVc1Zm9qMkN2cGtLNXhZU3FFMWdqZ1k2MW1haWdBdkQ0Tms1akZoUnpJVG9ZWndSTEdCYndTMFhpTF9XNkxDUA?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-01T13:16:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbWhMRHRfdW5sWHFjRFRtclpNTEY1MDZqbno2aHdBUHZDdHItN0tWZTVveVZsYmVrSXZpbjUwSnktZGRUU0NCZEV0dDFocy1PdHR2UmtFWU1LS0NOeUNyam1XZU8wLXBlWGVFamtZenhENzBwUmhBb2JsUTdwWkVSd3JqWjdHcEJvNDNyVzFEeWNucEtKRXJWZld2ZUlmamNtRXBHdTB3UXNURmIxRWhxMzBkdGpiM2t4OGlfcHdENGZvbVA5eGRPb3FpZEFCc2hfT0RXWjdxQXJZdw?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-01T11:35:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEV2cXJNSVYxZUFiaGdVSFU5eUJ6UU5FVzVVcmZEM0xtUUc2dVcyaGdNa1ZXY1Z6bnNaQ2tnd1lVSnFfS0Viam9vYmJtOERfdFFCckpfUkt4QmJLLWNTWEpaVHV1N25wUTlPdFFJOVpZbjZLa3Bsd0Q0V3BXVGM3bFNNM1dJTHJ2bFduLURKaXZsVG5FZzNXNHphOHdkOWdrSFE?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
       ]
     }
   ],
@@ -20822,7 +20824,7 @@
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-11-30T21:01:29.156880+00:00",
+      "dataAsOf": "2026-12-01T15:23:24.331009+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
