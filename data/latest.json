@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T21:36:14.101100+00:00",
+  "fetchedAt": "2026-12-08T10:32:52.020639+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -66,10 +66,10 @@
       }
     },
     "sp500": {
-      "ytd": 7.98,
+      "ytd": 5.31,
       "first": 6858.47,
-      "latest": 7405.98,
-      "date": "2026-12-03",
+      "latest": 7222.54,
+      "date": "2026-12-07",
       "cadence": "daily",
       "series": "SP500",
       "uiLabel": "S&P 500 seit Jahresbeginn",
@@ -98,7 +98,7 @@
     "tradeStress": {
       "value": 44,
       "label": "Erhöht",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "cadence": "daily",
       "method": "proxy",
       "components": {
@@ -120,7 +120,7 @@
   "globalComposite": {
     "value": 44.3,
     "label": "Beobachten",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "regions": {
     "europe": {
@@ -221,9 +221,9 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7405.98,
-      "chg": 4.72,
-      "chgPct": 0.06,
+      "val": 7222.54,
+      "chg": -74.53,
+      "chgPct": -1.02,
       "unit": "",
       "dec": 2
     },
@@ -253,15 +253,6 @@
       "chgPct": -1.38,
       "unit": "%",
       "dec": 2
-    },
-    {
-      "label": "EUR/USD",
-      "icon": "💱",
-      "val": 1.0894,
-      "chg": null,
-      "chgPct": null,
-      "unit": "",
-      "dec": 4
     }
   ],
   "history": {
@@ -932,10 +923,6 @@
       }
     ],
     "fedRate": [
-      {
-        "date": "2020-12-08",
-        "value": 0.09
-      },
       {
         "date": "2020-12-09",
         "value": 0.09
@@ -7665,10 +7652,6 @@
     ],
     "sp500": [
       {
-        "date": "2020-12-08",
-        "value": 3702.25
-      },
-      {
         "date": "2020-12-09",
         "value": 3672.82
       },
@@ -13679,6 +13662,14 @@
       {
         "date": "2026-12-03",
         "value": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "value": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "value": 7222.54
       }
     ],
     "sentiment": [
@@ -14400,10 +14391,6 @@
       }
     ],
     "tradeStress": [
-      {
-        "date": "2020-12-08",
-        "value": 15
-      },
       {
         "date": "2020-12-09",
         "value": 15
@@ -20611,6 +20598,10 @@
       {
         "date": "2026-12-04",
         "value": 44
+      },
+      {
+        "date": "2026-12-07",
+        "value": 44
       }
     ]
   },
@@ -20634,10 +20625,28 @@
       ]
     },
     {
-      "title": "China Affirms Monetary, Fiscal Policy Stances at Key Meeting",
+      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap",
       "source": "Bloomberg.com",
-      "publishedAt": "2026-12-07T10:40:04+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbHJ1bHZkT2I3cnRzdEJYVEVNVTJmUEExM0hyYXpaUFJOeEt1LU5sM29TYXcyS0pJR0lnMGdJdGZYQlNTajB3cEFkRTV3cl9kZUtBM0I4SEctaHRjUHBKOFJXVW1OS1N3emYtZGFQdkt6TjlyOVVhaGNfNkVqQi1WbGxIZ3haVVRnYmh0UEUyT2dwTmUtNkI5MkdDb3d4aG8zcFNXX3B6Uk95MEtIMVQ0d1VDZnd1cEEtYWNKZlZxeEFYZWp5am9BWmtKQ3NLd29iZDFVX0VlOTktdw?oc=5",
+      "publishedAt": "2026-12-08T10:22:06+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5",
+      "bucket": "Energie / Inflation",
+      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
+      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
+      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
+      "horizon": "Sofort bis einige Wochen.",
+      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
+      "assets": [
+        "Öl",
+        "Energieaktien",
+        "Inflation",
+        "Staatsanleihen"
+      ]
+    },
+    {
+      "title": "China Stock Market Likely To Open Under Water",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-08T01:01:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45QzhpVUc1S2dGWl9sbGNNZDBjcG95UzU5dTU4RTJuMlVKVThhNWRLQlU4azI4Z1RsWXRXMU1GSEtHekZzVEFVa0ZENUlzTGxFS3Zsam84aVE5ZWVaM0lKQVRrTWRCRDZPM2I0X0RHa0Q0TV9lOWEyVklOdnU4OXM?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -20651,62 +20660,10 @@
       ]
     },
     {
-      "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
+      "title": "Indian shares pause as consolidation continues; oil slides, Fed in focus",
       "source": "Reuters",
-      "publishedAt": "2026-12-07T18:40:49+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "The Stock Market Just Flashed a Rare Warning for the 2nd Time This Century. Here's What History Says Is Coming in 2027.",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-07T11:51:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjh4RldWN1lEbER0MUdmX0xteVoteHpQNFVBRWQwZzVPZ2hza2kwaW1WclA5Snl5ZmFxNGZhTEtJdGdwcFFxdEhUM3ZPZGhROFo2S0NvXy02cjlLbm5fUG9VWXpUNk9NN3BtNWJfX3NwZmdiR3lFVmtlaTJubFUwRG1uMmNTcm9ieGVfa0YtcFFJVjdmNG04RnN2ZklxWnZRTVZ5dG5pbVVzQ1lzMGpGUGtFUFMtUktfaWc?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Markets Brief: Vanguard’s Take on AI Risk in Stock Portfolios",
-      "source": "Morningstar",
-      "publishedAt": "2026-12-07T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTdobVh2WmRQR0I3TlhzU1hxemVmSm5KU1hkekkzTGlFdmhUc3labnNOUlc3X0RhVDN1RGx1d01ROEFKc0U2dVhUeWx1WGczVEIyaWVSM19KSDBiRHltdVlEZjlJcWc4REJ3YktXc1hJRnlVcWJSbGU4c21jcDlxck5zdDRtUWxGM0UweEtVVjZMWnM?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10%",
-      "source": "LancasterOnline",
-      "publishedAt": "2026-12-07T17:51:38+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQV0hiT1hIaktqZ0hHc2tjR2duaWlzWExLMDhfS3FJR1FUTDFhU3JoZmxTYzMwVThCMmVMdlhXNUJIVUlUUl9HREltcTN2VHl4M25SMWNpOWtXbkdDX3lXWFBzWnA1OU1JOGk3OVc0RjhxUXpXNW1ZR2JjZ0VlNTdzRHRBMk1adXJVTWRLcnVyUUQ2UldKOFVJODRDZlNDWFBXZkctQmlqenlfRWJpMkhBY1lSWmNCX3VlRVVMMEhmVVhPVmI2NnRWQ19zbEswbWhvdnVyb1lET1k1ZTBDMWUyQjV5ZU5EQlJwb0hSalFidGhHMmZxMElldEZZZWFzVm5NdFE?oc=5",
+      "publishedAt": "2026-12-08T04:15:59+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYS1VRzVhVTJOYlBhQTd2R0ZXdWg3OVJDcFA5UWlwNHBVS2FMQjFNRWt6WkJGSGk3MmQyZFA1TXVFbXJ0Z3ZiRjgtNUxhVW5uaHBQWTA4YXhBaUc5bHQ5WE1RZkt2MGFwM0JoemczZkRMZVNsazU5WGhWbmVleVNZUE96OWlYZkFGYzluMUxtb0dZUGxIclcxN3FR?oc=5",
       "bucket": "Energie / Inflation",
       "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
       "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
@@ -20718,6 +20675,42 @@
         "Energieaktien",
         "Inflation",
         "Staatsanleihen"
+      ]
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-08T10:07:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
+      "bucket": "Energie / Inflation",
+      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
+      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
+      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
+      "horizon": "Sofort bis einige Wochen.",
+      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
+      "assets": [
+        "Öl",
+        "Energieaktien",
+        "Inflation",
+        "Staatsanleihen"
+      ]
+    },
+    {
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+      "source": "LancasterOnline",
+      "publishedAt": "2026-12-08T07:07:24+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaE5wZ3AzeWd2REVVNWdJYlVoNHVWVmhrN0pYTGRmLVgzUWd5TWgwd3NqVTdoZDJOX0tXWlkxaVhJeWZpYTh1UGE1UVBEc3R6bk1vVTBXWGJYZDZ5OWVGa0VBNGhyZVlKTHo1d2lwWHMtUmoxblcxY0pqUHI0T3N4ajBBT1ZnbUxtVjVsWHlrS004LXR6UmZyTUI4R094RFAyb3pyRnZQa1lKS1Z3S016QnVJUl9odmFkQnFBUkQtQldHdGZMTFNuSHBRS1ktSmNJZ2FONkJJUTQwcUpXd2hnM0daUjBNTGlHOVhnUGplY3NsWFZHb09rTGlZd0o2YUJwWWxlYXBkLTJfdEtKLVE?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
       ]
     }
   ],
@@ -20823,7 +20816,7 @@
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-07T21:36:14.101100+00:00",
+      "dataAsOf": "2026-12-08T10:32:52.020639+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
