@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:43:48.082213+00:00",
+  "generatedAt": "2026-12-10T02:43:32.120346+00:00",
   "meta": {
     "schemaVersion": "1.0",
     "sourceSummary": [
@@ -12,22 +12,22 @@
   },
   "marketStatus": {
     "phase": {
-      "title": "Erhöhte Vorsicht",
-      "value": 44.0,
+      "title": "Defensivere Haltung sinnvoll",
+      "value": 51.0,
       "unit": "",
       "tone": "m",
-      "status": "Mehr Spannungen als in ruhigeren Phasen."
+      "status": "Belastungssignale sind breiter sichtbar."
     },
     "vix": {
       "title": "Erhöhte Nervosität",
-      "value": 23.3,
+      "value": 21.8,
       "unit": "",
       "tone": "m",
-      "status": "VIX bei 23.3. Merklich über dem langjährigen Durchschnitt."
+      "status": "VIX bei 21.8. Merklich über dem langjährigen Durchschnitt."
     },
     "breadth": {
-      "title": "48 % über 200T-Ø (Proxy)",
-      "value": 48,
+      "title": "51 % über 200T-Ø (Proxy)",
+      "value": 51,
       "unit": "%",
       "tone": "m",
       "status": "Näherungswert abgeleitet aus VIX-Niveau. Direktdaten nicht via FRED verfügbar."
@@ -379,9 +379,6 @@
           "value": 3.63
         },
         {
-          "value": 3.63
-        },
-        {
           "value": 3.88
         },
         {
@@ -527,6 +524,9 @@
         },
         {
           "value": 3.88
+        },
+        {
+          "value": 3.89
         },
         {
           "value": 3.89
@@ -659,23 +659,23 @@
   ],
   "marketBottomProbability": {
     "title": "Market Bottom Probability",
-    "score": 57,
-    "scoreLabel": "57 %",
+    "score": 45,
+    "scoreLabel": "45 %",
     "reason": "Rezessionsrisiko begrenzt; Sahm Rule unter Warnschwelle",
     "interpretation": "Signalkonstellation weist auf mögliche Erholungsphase hin."
   },
   "crashProbability": {
     "title": "Crash Probability",
-    "score": 8,
-    "scoreLabel": "8 %",
-    "reason": "Stress 44/100, Rezessionsrisiko 1.2 %, VIX 23.3.",
+    "score": 18,
+    "scoreLabel": "18 %",
+    "reason": "Stress 51/100, Rezessionsrisiko 1.2 %, VIX 21.8.",
     "interpretation": "Crash-Risiko derzeit begrenzt."
   },
   "timingQuality": {
     "title": "Timing-Qualität",
     "score": 0,
-    "scoreLabel": "Zu früh 31 % · Optimal 16 % · Zu spät 53 %",
-    "reason": "Bottom-Signal 57 %, Crash-Risiko 8 %.",
+    "scoreLabel": "Zu früh 25 % · Optimal 13 % · Zu spät 62 %",
+    "reason": "Bottom-Signal 45 %, Crash-Risiko 18 %.",
     "interpretation": "Leichtes Timing-Signal – noch nicht breit bestätigt."
   },
   "updateTriggers": {
@@ -696,7 +696,7 @@
   },
   "timeVsTiming": {
     "timeInMarket": "Langfristige Anlagepläne profitieren historisch von Korrekturen, wenn sie diszipliniert durchgehalten werden. Wer raus ist, verpasst die meisten Erholungstage.",
-    "marketTiming": "Das aktuelle Umfeld zeigt erhöhte Spannungen. Stress-Score 44/100. Wer neue Positionen aufbaut, profitiert von gestaffeltem Einstieg.",
+    "marketTiming": "Das aktuelle Umfeld zeigt erhöhte Spannungen. Stress-Score 51/100. Wer neue Positionen aufbaut, profitiert von gestaffeltem Einstieg.",
     "summary": "Die Trennung zwischen langfristiger Logik und kurzfristiger Marktlesart bleibt der wichtigste Hebel gegen emotionale Fehlentscheidungen."
   },
   "charts": {
@@ -3707,10 +3707,6 @@
     ],
     "vix": [
       {
-        "date": "2025-10-09",
-        "value": 16.43
-      },
-      {
         "date": "2025-10-10",
         "value": 21.66
       },
@@ -4905,29 +4901,13 @@
       {
         "date": "2026-12-07",
         "value": 23.26
+      },
+      {
+        "date": "2026-12-08",
+        "value": 21.83
       }
     ],
     "brent": [
-      {
-        "date": "2025-09-26",
-        "value": 71.15
-      },
-      {
-        "date": "2025-09-29",
-        "value": 69.0
-      },
-      {
-        "date": "2025-09-30",
-        "value": 68.52
-      },
-      {
-        "date": "2025-10-01",
-        "value": 66.67
-      },
-      {
-        "date": "2025-10-02",
-        "value": 65.44
-      },
       {
         "date": "2025-10-03",
         "value": 66.13
@@ -6107,15 +6087,35 @@
       {
         "date": "2026-12-01",
         "value": 98.28
+      },
+      {
+        "date": "2026-12-02",
+        "value": 101.81
+      },
+      {
+        "date": "2026-12-03",
+        "value": 99.52
+      },
+      {
+        "date": "2026-12-04",
+        "value": 96.89
+      },
+      {
+        "date": "2026-12-07",
+        "value": 95.19
+      },
+      {
+        "date": "2026-12-08",
+        "value": 101.36
       }
     ]
   },
   "news": [
     {
-      "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T22:24:33+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+      "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+      "source": "PBS",
+      "publishedAt": "2026-12-09T21:53:33+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -6130,27 +6130,81 @@
       ]
     },
     {
-      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+      "title": "China Stock Market May Tick Higher On Thursday",
       "source": "Nasdaq",
-      "publishedAt": "2026-12-09T04:35:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFhDd1hreGJnU2lGM0hsbjMyeDFjVHJTMEhHQTluN1NnMHo4SVdmRXJfdm5vT0tPZzhhMjJWdnNxcnh0emdYYVptOGJoWjdCbUV1WURZQUJaeHk2ZmpzV010Um1zVnVDanU2cTVtWHJGRUloaTNMdjZWRzhlcEJrbDVZajBtckhZSDVoRW5sV2x3TVlkWGhnd3J6NXd5eXFtSEoxR3RWc2d3TTYwOUFhZWs3QW1YandpTFpud0FvWQ?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "publishedAt": "2026-12-10T01:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmFXQ3hyajdmVVJJZ0xYck5tUWUxUW8taVZ3NWxCT2lNdWdBRVlTbDlod3FIWFBMOVE1Z2psbGVaWHpRZ1FLT2ZHeHB5ZjVTZDBySlQ2VFZNX1NOSFI3TnBoUGVPbnVBdF9DeU5RbkNSZHVHN0hPcUpSSWFCZEw1Zw?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
       "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
       ]
     },
     {
-      "title": "Wells Fargo Investment Institute Sees Earnings Driving Stock Market Gains in 2027",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-08T20:47:42+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM25pYlpVWnlqRG9ES0hRQy1fLW5xdktpeUxVZFNWQ1VxX3Y3SHE1SWZhYlUyVzZ3NklwWmNWbjJOZTZEcjl1NE1GVkJzOUwwekZSVEt1dWsxbFpzX29RckE1alFhemt6NnFXVF9YbXdJcmtDa0ZiNGUyeGswTTNjcEtGRHdILTRjczZIRW1TUnZIbm0tTnUtaDRNdGFrUzc0UFQtbXhXSkJDdThSTzdicmJmQ3lXVlJhMmFfWGVNUkRxSFVLM1p6cg?oc=5",
+      "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming",
+      "source": "LancasterOnline",
+      "publishedAt": "2026-12-09T20:34:08+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbjdlbjFZV0ZUMFJfUWJQQTZNbzlDXzFwWU1qYnNfamRqbkpfNXVXaXN0NVp0N2tuUlQzOGtDY042UmtQd005RXMyM3ZjUEFLaDJQNTRLbHFleWF6cGNkdGZrNjNJV2hGTHJLV0pyN0ZPekh1Umc3b1BVOTlCbEE1Qm05aU53UFpPRm9rMUFYbmNiWFVQMHVCeGJRMjVUTFpfTnRqbDhQQVdwREJteFNfU1dzZzJlU290b2thMmZ4TDFJYU50TTF1bkRuYm1kUlpmamt0V18zNXZJaC1MM2ZNRlJKUzEwQmw2ZGZ0OERwbDNtTmFMc3Z0RTFTVlpxeU1fN01Vazc1TDl5QUhienJRTktBVkZ1ekU?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T22:21:45+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come",
+      "source": "Hartford Courant",
+      "publishedAt": "2026-12-09T19:00:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHhSbEJZTmxfTERncExMX1FzZkJ1Wnp4ZktXOHpXN2JBWXJZeGRZR2llVUV6czNoYlZuZVR3NUR3Wl9TUmtqU3lVOVVUTE1xSFZkYWIxWnE2dzEwUnpKengzQlgxR19IU0hZeHBaVmNvZWZuMlE0UzJIV284bDNoc1ZwallqLU0?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-09T22:03:04+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQmp3eE1uVEMxVHJiWEwtR3VneGdHNEdST1lBblQzVjVHSmFxY3N2a0NaeXh0NE94LUZBMVJzLUpvQW1IQllzeHdGSG9tbmFzc2RQSXQtYmVabjFjUS1VLXpxWnQxaFNSYkV1M0t1VVhlanNyLWRpQ09Gajh6YXBFOHhPNWdNTkRhNW8yVU84Zk44VWZjQzRjUjloc2JjV1lXUVZheDg1ODNpbkpJckJEclZOMGw5QmZBLVc2YWlub0wxcjJBZXc3QUotYTZCS2dDcHplUnlGU0ZvYWpLZGhrYW9MM0YzbXlOcmVLbHBQQ2R4bEdCaW55V2NkQQ?oc=5",
       "bucket": "Unternehmensgewinne",
       "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
       "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
@@ -6161,60 +6215,6 @@
         "Aktien",
         "Sektoren",
         "Gewinnschätzungen"
-      ]
-    },
-    {
-      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "source": "Investor's Business Daily",
-      "publishedAt": "2026-12-09T04:05:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "The Federal Reserve could be the stock market's next big problem",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-08T12:56:42+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "Global stocks steady ahead of Fed, AI jitters persist",
-      "source": "Reuters",
-      "publishedAt": "2026-12-09T09:24:02+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
       ]
     }
   ]
