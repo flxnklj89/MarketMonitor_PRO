@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T19:24:35.370828+00:00",
+  "fetchedAt": "2026-12-11T10:02:51.762909+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -96,7 +96,7 @@
       "confidence": "low"
     },
     "tradeStress": {
-      "value": 51,
+      "value": 47,
       "label": "Erhöht",
       "date": "2026-12-09",
       "cadence": "daily",
@@ -105,7 +105,7 @@
         "vix": 20.73,
         "brent": 101.36,
         "eurusd": 1.0841,
-        "us10y": 5.01
+        "us10y": 4.92
       },
       "uiLabel": "Marktstress",
       "shortText": "Verdichteter Stressmesser aus Markt- und Preisvariablen.",
@@ -120,7 +120,7 @@
   "globalComposite": {
     "value": 44.3,
     "label": "Beobachten",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "regions": {
     "europe": {
@@ -248,9 +248,9 @@
     {
       "label": "US 10Y",
       "icon": "📉",
-      "val": 5.01,
-      "chg": 0.0,
-      "chgPct": 0.0,
+      "val": 4.92,
+      "chg": -0.09,
+      "chgPct": -1.8,
       "unit": "%",
       "dec": 2
     },
@@ -936,10 +936,6 @@
       }
     ],
     "fedRate": [
-      {
-        "date": "2020-12-11",
-        "value": 0.09
-      },
       {
         "date": "2020-12-14",
         "value": 0.09
@@ -7668,10 +7664,6 @@
       }
     ],
     "sp500": [
-      {
-        "date": "2020-12-11",
-        "value": 3663.46
-      },
       {
         "date": "2020-12-14",
         "value": 3647.49
@@ -14409,10 +14401,6 @@
     ],
     "tradeStress": [
       {
-        "date": "2020-12-11",
-        "value": 15
-      },
-      {
         "date": "2020-12-14",
         "value": 15
       },
@@ -20618,7 +20606,7 @@
       },
       {
         "date": "2026-12-09",
-        "value": 51
+        "value": 47
       }
     ]
   },
@@ -20626,7 +20614,7 @@
     {
       "title": "December 10, 2026 -- Notice of Open Board Meeting",
       "source": "Federal Reserve (.gov)",
-      "publishedAt": "2026-12-10T15:51:38+00:00",
+      "publishedAt": "2026-12-11T03:46:04+00:00",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LYTE5TE54RmNFRWhCaXhvV0M3ZUYtWXhjNGg1a0EySmRoQWJtYzU1VGVkZ2dmMFRVWlUtVm5vS0x2MFplS1M5S1RSRFRzQUxQNU5UR2FYNFVib2tkZFlkY3lvRjgxdW55ZXB4SXpYemYyRER6UEJaTWl4Q2xQdw?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
@@ -20641,28 +20629,10 @@
       ]
     },
     {
-      "title": "Here is how the latest rate hike will impact your money",
-      "source": "Reuters",
-      "publishedAt": "2026-12-10T17:06:18+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
-      "bucket": "Zinsen / Inflation",
-      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
-      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
-      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
-      "horizon": "Von sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
-      "assets": [
-        "Staatsanleihen",
-        "Aktien",
-        "US-Dollar",
-        "Gold"
-      ]
-    },
-    {
-      "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
+      "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
       "source": "Yahoo Finance",
-      "publishedAt": "2026-12-10T17:34:45+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRE9kVnFlTHdOaVpBV3k4MkVLdFdJN09qV3Q1eWd0X2JnN05nZEZhQmRNSF9DZzJ1aDVTQjFlYWVZMk1aTUVWVDkxYzdxM0twNGlGdlJtTjdtdXhiNGVkUGFhU2pqQVBCcTQ3c2pNa1lSbnhWUW1Fak42ZjJHZURnclZnUU5SSnFmVVo3VVBzQzVKWjYxWHc?oc=5",
+      "publishedAt": "2026-12-11T09:32:36+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20677,10 +20647,28 @@
       ]
     },
     {
-      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-10T12:21:44+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2dUbU9GWFFhZFFUX0NPOXVDazF6SWpkZURXLVMwcU95RFV5dkc0aWZaZGlyaWVvTEZMMzAtaHNHa3d0b3BXS3d4WHR5ZnplZHdZUm9qM3c3MEp1T2N5WjB4WWtNcjkzVmgycU1EcnFFRHFFQUhaeUV2NkxIY2R3cVRTdWk2aUl3ajBMbXBfa2tkY0ZaT015M05WSTloTXROZlJQVEg3VmdrZFZIUGfSAbMBQVVfeXFMTXZvM1BiUEV5bmhmdzdDbkY4WGJpa1JlaEpRVHRWZUo4TkFha2hscWJtbXNrek5rdHY1NzZyUHhwT2x4VEktaFpJNVByblFPWnAyUjRVTmxFdnpTT2E2dEMzNEdtb0tna0p5RDFSOHZheFhKOWl5VVZyX3Uzd1lvc2lrNnlIN0piRUpLczlyblRTZEJ6ZThHaUZKSGtDQlNsMkRscHpqdWNUR0VjMThaSS1pVXc?oc=5",
+      "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+      "source": "Seattle Post-Intelligencer",
+      "publishedAt": "2026-12-11T09:05:24+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUwxZ0hwcERjTWFLUDZ4aVFVY3FaeTg1WEprOE0xTFdpOEFGTlprRkVyNDFfNG9DSVZiZDBNNm9oZnZKaEJ0WWJRY0xkbGNyM1ZYMTljQzJCd2VxUkZwa001MTFzS0Y0TU1xelIyOElhbnVxY3lTLVl1SnR6WGlPQWhnNHdob2dXWTZtbzJ2MDVyU01iMUU1V2wxb0g?oc=5",
+      "bucket": "Energie / Inflation",
+      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
+      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
+      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
+      "horizon": "Sofort bis einige Wochen.",
+      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
+      "assets": [
+        "Öl",
+        "Energieaktien",
+        "Inflation",
+        "Staatsanleihen"
+      ]
+    },
+    {
+      "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide",
+      "source": "The Hill",
+      "publishedAt": "2026-12-10T20:48:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20695,10 +20683,10 @@
       ]
     },
     {
-      "title": "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-10T09:22:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXdPOTBRV3J6WlFCc2NBTDBVZnBYODh0bzRMMER3VzFhTUZBdUlsRjA4S0o0eGJkY2c3Vlp2bFlNMGNReksxUEhSem9GQ1VYcl80b2FBbXlRZUFlb0dHdDc0TjZLamRLMFE3MjZfOG85V2RpNDVyZWE0RGhlWEhPbXc0U2JySkRFYXJ0MWI4QjhJMUE2UEVQMGYzRWp6UjZWODljN2Q5Z19yT0lyZldLRVFWYTNwTHFYbFRBYXpB?oc=5",
+      "title": "Stocks slide on AI financing worries, boosting US bonds",
+      "source": "Reuters",
+      "publishedAt": "2026-12-11T08:08:46+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20713,10 +20701,10 @@
       ]
     },
     {
-      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-      "source": "WSJ",
-      "publishedAt": "2026-12-10T17:38:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWlDQTd1enJEQlVnbmNDSnptLUlVY2hLRmFDOUtFOTIzcjFmVDJHdlBWN1o5RldXanNHR1FDZXhwWlAyREpXYXlrVjlQN3JMOUQzNVlCQVVDU1NhYUhtd1ozb1dLOTlhRXZDZmU1OUlvaFQ1aG5rNThHTUk1NnV3ZzZsTjVsV0FGR1pKNHVfekx4NkZZcWJTVjFxWmRoTmZ1WVE?oc=5",
+      "title": "Stock Market Tanks On Hawkish Fed & AI Credit Crunch",
+      "source": "Yardeni QuickTakes",
+      "publishedAt": "2026-12-11T04:01:28+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcTF5d2plenRzUlpIRGNqZ2tybzM3dXlpcmNsTTRzMnBudEF1NXVyOEk5QlhiSk91ZVlycUQ3T3ZqcDllaGdPSGtuU3NyR2pEUzdwOTVqcERvMEo5R1JVN0otR0hhUURhNjZVT254c2JVTDlhZm1iVGVXTEYwd196R3U1bjZZYkhCaVhha2Z3?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20781,7 +20769,7 @@
     {
       "id": "A",
       "title": "Basisszenario: stabile Marktphase",
-      "probability": 45,
+      "probability": 46,
       "summary": "Wachstum bleibt grundsätzlich intakt, während Belastungsfaktoren überschaubar bleiben.",
       "supportedBy": [
         "Rezessionsrisiko wirkt noch nicht dominant",
@@ -20798,7 +20786,7 @@
     {
       "id": "B",
       "title": "Zwischenszenario: erhöhte Vorsicht",
-      "probability": 31,
+      "probability": 30,
       "summary": "Das Umfeld wird anspruchsvoller. Stresssignale nehmen zu, ohne bereits ein klares Eskalationsbild zu erzeugen.",
       "supportedBy": [
         "Marktstress ist sichtbar erhöht",
@@ -20830,13 +20818,13 @@
   "hero": {
     "phase": {
       "label": "Defensivere Haltung sinnvoll",
-      "score": 51.0,
+      "score": 47.0,
       "summary": "Die Belastung ist breiter sichtbar. Einzelne Warnsignale greifen spürbar ineinander.",
       "interpretation": "Der Monitor signalisiert ein zunehmend anspruchsvolles Umfeld.",
       "actionMatrixKey": "defensive"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-10T19:24:35.370828+00:00",
+      "dataAsOf": "2026-12-11T10:02:51.762909+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
