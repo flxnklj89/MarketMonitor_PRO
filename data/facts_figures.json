@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:23:15.097156+00:00",
+  "generatedAt": "2026-12-17T14:58:15.525704+00:00",
   "meta": {
     "schemaVersion": "1.0",
     "sourceSummary": [
@@ -12,33 +12,33 @@
   },
   "marketStatus": {
     "phase": {
-      "title": "Defensivere Haltung sinnvoll",
-      "value": 45.0,
+      "title": "Erhöhte Vorsicht",
+      "value": 38.0,
       "unit": "",
       "tone": "m",
-      "status": "Belastungssignale sind breiter sichtbar."
+      "status": "Mehr Spannungen als in ruhigeren Phasen."
     },
     "vix": {
       "title": "Erhöhte Nervosität",
-      "value": 25.4,
+      "value": 23.8,
       "unit": "",
       "tone": "m",
-      "status": "VIX bei 25.4. Merklich über dem langjährigen Durchschnitt."
+      "status": "VIX bei 23.8. Merklich über dem langjährigen Durchschnitt."
     },
     "breadth": {
-      "title": "44 % über 200T-Ø (Proxy)",
-      "value": 44,
+      "title": "47 % über 200T-Ø (Proxy)",
+      "value": 47,
       "unit": "%",
       "tone": "m",
       "status": "Näherungswert abgeleitet aus VIX-Niveau. Direktdaten nicht via FRED verfügbar."
     }
   },
   "overallMode": {
-    "title": "Erhöhte Aufmerksamkeit",
+    "title": "Geordnet",
     "value": null,
     "unit": "",
-    "tone": "m",
-    "status": "Signale verschlechtern sich, aber noch keine breite Eskalation."
+    "tone": "l",
+    "status": "Kein übergreifendes Stresssignal aktiv."
   },
   "technicalTriggers": [
     {
@@ -508,9 +508,6 @@
           "value": 3.88
         },
         {
-          "value": 3.88
-        },
-        {
           "value": 3.89
         },
         {
@@ -533,6 +530,9 @@
         },
         {
           "value": 3.89
+        },
+        {
+          "value": 4.14
         },
         {
           "value": 4.14
@@ -666,16 +666,16 @@
   },
   "crashProbability": {
     "title": "Crash Probability",
-    "score": 41,
-    "scoreLabel": "41 %",
-    "reason": "Stress 45/100, Rezessionsrisiko 1.2 %, VIX 25.4.",
-    "interpretation": "Moderates Crash-Risiko – Situation beobachtungswürdig."
+    "score": 22,
+    "scoreLabel": "22 %",
+    "reason": "Stress 38/100, Rezessionsrisiko 1.2 %, VIX 23.8.",
+    "interpretation": "Crash-Risiko derzeit begrenzt."
   },
   "timingQuality": {
     "title": "Timing-Qualität",
     "score": 0,
     "scoreLabel": "Zu früh 31 % · Optimal 16 % · Zu spät 53 %",
-    "reason": "Bottom-Signal 57 %, Crash-Risiko 41 %.",
+    "reason": "Bottom-Signal 57 %, Crash-Risiko 22 %.",
     "interpretation": "Leichtes Timing-Signal – noch nicht breit bestätigt."
   },
   "updateTriggers": {
@@ -696,7 +696,7 @@
   },
   "timeVsTiming": {
     "timeInMarket": "Langfristige Anlagepläne profitieren historisch von Korrekturen, wenn sie diszipliniert durchgehalten werden. Wer raus ist, verpasst die meisten Erholungstage.",
-    "marketTiming": "Das aktuelle Umfeld zeigt erhöhte Spannungen. Stress-Score 45/100. Wer neue Positionen aufbaut, profitiert von gestaffeltem Einstieg.",
+    "marketTiming": "Das aktuelle Umfeld zeigt erhöhte Spannungen. Stress-Score 38/100. Wer neue Positionen aufbaut, profitiert von gestaffeltem Einstieg.",
     "summary": "Die Trennung zwischen langfristiger Logik und kurzfristiger Marktlesart bleibt der wichtigste Hebel gegen emotionale Fehlentscheidungen."
   },
   "charts": {
@@ -3707,10 +3707,6 @@
     ],
     "vix": [
       {
-        "date": "2025-10-17",
-        "value": 20.78
-      },
-      {
         "date": "2025-10-20",
         "value": 18.23
       },
@@ -4905,6 +4901,10 @@
       {
         "date": "2026-12-15",
         "value": 25.4
+      },
+      {
+        "date": "2026-12-16",
+        "value": 23.77
       }
     ],
     "brent": [

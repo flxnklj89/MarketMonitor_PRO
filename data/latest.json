@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T05:23:07.100232+00:00",
+  "fetchedAt": "2026-12-17T14:57:58.489120+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -28,7 +28,7 @@
     },
     "fedRate": {
       "value": 4.14,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate",
@@ -96,13 +96,13 @@
       "confidence": "low"
     },
     "tradeStress": {
-      "value": 45,
+      "value": 38,
       "label": "Erhöht",
       "date": "2026-12-16",
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 25.4,
+        "vix": 23.77,
         "brent": 83.33,
         "eurusd": 1.079,
         "us10y": 4.84
@@ -118,21 +118,21 @@
     }
   },
   "globalComposite": {
-    "value": 44.3,
+    "value": 40.7,
     "label": "Beobachten",
     "date": "2026-12-17"
   },
   "regions": {
     "europe": {
       "name": "Europa",
-      "score": 56.0,
+      "score": 45.0,
       "label": "Beobachten",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
-        "value": 4.01,
-        "date": "2026-10-01",
+        "value": 3.63,
+        "date": "2026-11-01",
         "unit": "%",
         "cadence": "monthly",
         "series": "CP0000EZ19M086NEST"
@@ -140,7 +140,7 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.5,
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
@@ -230,9 +230,9 @@
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 25.4,
-      "chg": 0.79,
-      "chgPct": 3.21,
+      "val": 23.77,
+      "chg": -1.63,
+      "chgPct": -6.42,
       "unit": "",
       "dec": 2
     },
@@ -6942,6 +6942,10 @@
       },
       {
         "date": "2026-12-15",
+        "value": 4.14
+      },
+      {
+        "date": "2026-12-16",
         "value": 4.14
       }
     ],
@@ -20614,7 +20618,7 @@
       },
       {
         "date": "2026-12-16",
-        "value": 45
+        "value": 38
       }
     ]
   },
@@ -20669,7 +20673,7 @@
     {
       "id": "A",
       "title": "Basisszenario: stabile Marktphase",
-      "probability": 47,
+      "probability": 49,
       "summary": "Wachstum bleibt grundsätzlich intakt, während Belastungsfaktoren überschaubar bleiben.",
       "supportedBy": [
         "Rezessionsrisiko wirkt noch nicht dominant",
@@ -20686,7 +20690,7 @@
     {
       "id": "B",
       "title": "Zwischenszenario: erhöhte Vorsicht",
-      "probability": 30,
+      "probability": 29,
       "summary": "Das Umfeld wird anspruchsvoller. Stresssignale nehmen zu, ohne bereits ein klares Eskalationsbild zu erzeugen.",
       "supportedBy": [
         "Marktstress ist sichtbar erhöht",
@@ -20703,29 +20707,27 @@
     {
       "id": "C",
       "title": "Stressszenario: defensivere Marktphase",
-      "probability": 23,
+      "probability": 22,
       "summary": "Mehrere belastende Signale greifen gleichzeitig ineinander und erhöhen die Wahrscheinlichkeit einer klaren Risk-off-Phase.",
-      "supportedBy": [
-        "Stressindikatoren senden ein klareres Warnsignal"
-      ],
+      "supportedBy": [],
       "probabilityChange": {
-        "direction": "up",
-        "label": "steigt",
-        "reason": "Die Wahrscheinlichkeit steigt, weil Stress, Konjunkturrisiko und Marktverhalten gleichzeitig schlechter werden."
+        "direction": "stable",
+        "label": "stabil",
+        "reason": "Die Wahrscheinlichkeit bleibt stabil, weil die Belastung zwar sichtbar ist, aber nicht klar weiter eskaliert."
       },
       "investorMeaning": "Für Anleger wäre dieses Bild ein Hinweis auf erhöhte emotionale Disziplin und vorsichtigere Interpretation von Risiken."
     }
   ],
   "hero": {
     "phase": {
-      "label": "Defensivere Haltung sinnvoll",
-      "score": 45.0,
-      "summary": "Die Belastung ist breiter sichtbar. Einzelne Warnsignale greifen spürbar ineinander.",
-      "interpretation": "Der Monitor signalisiert ein zunehmend anspruchsvolles Umfeld.",
-      "actionMatrixKey": "defensive"
+      "label": "Erhöhte Vorsicht",
+      "score": 38.0,
+      "summary": "Das Gesamtbild bleibt geordnet, zeigt aber mehr Spannungen als in einer ruhigen Normalphase.",
+      "interpretation": "Der Fokus verschiebt sich von Routine hin zu erhöhter Aufmerksamkeit.",
+      "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-17T05:23:07.100232+00:00",
+      "dataAsOf": "2026-12-17T14:57:58.489120+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
