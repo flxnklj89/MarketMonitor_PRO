@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T04:55:26.689476+00:00",
+  "fetchedAt": "2026-12-21T17:44:22.983717+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -28,7 +28,7 @@
     },
     "fedRate": {
       "value": 4.14,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate",
@@ -66,10 +66,10 @@
       }
     },
     "sp500": {
-      "ytd": 4.93,
+      "ytd": 6.46,
       "first": 6858.47,
-      "latest": 7196.6,
-      "date": "2026-12-17",
+      "latest": 7301.33,
+      "date": "2026-12-18",
       "cadence": "daily",
       "series": "SP500",
       "uiLabel": "S&P 500 seit Jahresbeginn",
@@ -96,13 +96,13 @@
       "confidence": "low"
     },
     "tradeStress": {
-      "value": 38,
-      "label": "Erhöht",
-      "date": "2026-12-17",
+      "value": 31,
+      "label": "Entspannt",
+      "date": "2026-12-18",
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 20.38,
+        "vix": 17.39,
         "brent": 83.33,
         "eurusd": 1.079,
         "us10y": 4.99
@@ -127,7 +127,7 @@
       "name": "Europa",
       "score": 45.0,
       "label": "Beobachten",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
@@ -140,7 +140,7 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.5,
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
@@ -221,18 +221,18 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7196.6,
-      "chg": 222.52,
-      "chgPct": 3.19,
+      "val": 7301.33,
+      "chg": 104.73,
+      "chgPct": 1.46,
       "unit": "",
       "dec": 2
     },
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 20.38,
-      "chg": -3.39,
-      "chgPct": -14.26,
+      "val": 17.39,
+      "chg": -2.99,
+      "chgPct": -14.67,
       "unit": "",
       "dec": 2
     },
@@ -6942,6 +6942,10 @@
       },
       {
         "date": "2026-12-17",
+        "value": 4.14
+      },
+      {
+        "date": "2026-12-18",
         "value": 4.14
       }
     ],
@@ -13679,6 +13683,10 @@
       {
         "date": "2026-12-17",
         "value": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "value": 7301.33
       }
     ],
     "sentiment": [
@@ -20611,14 +20619,18 @@
       {
         "date": "2026-12-17",
         "value": 38
+      },
+      {
+        "date": "2026-12-18",
+        "value": 31
       }
     ]
   },
   "news": [
     {
-      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "title": "Wall Street climbs as investors weigh AI, inflation risks",
       "source": "Reuters",
-      "publishedAt": "2026-12-21T00:51:27+00:00",
+      "publishedAt": "2026-12-21T15:20:11+00:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
@@ -20634,27 +20646,10 @@
       ]
     },
     {
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-21T04:26:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-      "source": "FXEmpire",
-      "publishedAt": "2026-12-21T02:02:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+      "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
+      "source": "The Berkshire Edge",
+      "publishedAt": "2026-12-21T05:05:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -20669,54 +20664,73 @@
       ]
     },
     {
-      "title": "Japan Stock Market May Add To Its Winnings On Monday",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-20T23:18:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTI0bkwyUl9NMkh0aW5LdXRRa05ZNWdEZHFoQzg2U0RVd1hod2cxcUwtRk1UbjlIckJjUkZWRW9OSGM5MEJWcHRyMkk3SFB3dktUS29WdUVEQWg5Y0RsT2dUQVY2bzV6RjZfbjdHYkpLWVE5Ty1GUk1wQ0REaHlibXF2c1NDa2M?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "Why China’s stock market can’t keep up with India’s",
-      "source": "The Japan Times",
-      "publishedAt": "2026-12-20T04:17:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazBLdFpVbkFTU2huOGtnTHh5X3BUVjNfa2pZOXd6M1lYNFhEYWJhUXFMekRQUTRVd2hnTWh4QmVGZld5NWFmc0E5dU1nRWdsUFBVellLcnF1bGRBdXBZZi00XzNLbUlTMHctZl9yVkVrcUhZd1lMVzdfYmRBN1UzN2o1VXRVOFRMZXV5WjVRMk5UdTlf?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "Oracle Earnings Summary: Stock Rose +24% On The Week, As Forward Estimate Revisions Remain Quiet",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-21T03:56:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUNoZ05hT0ZvYmx4djBMeWY3WGF2QTBTcnlZUFljdXg3Z0hGSlB2Y2JiQkIxUDMwaUFrT1JvVXROa1laZWNFVmVuV1U5Z1dwMHJKbkFuNC1wZEJkZVRwYU0wbDE4OEpaUk5lQjFSdlg0VVdDR1dOa1B6VG1lNWk0QVRJV2V6NkJfNmNCSzkwclYzcm5zWDBpVzRpMlMwYzFJVE1KXzVGdWx3a2ZncEZpNktHNDZ0QjlyYkwxSUdpSTB2bWg3WDFKZjQ3TQ?oc=5",
-      "bucket": "Unternehmensgewinne",
-      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
-      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
-      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
-      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
-      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
+      "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-21T16:41:11+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
       "assets": [
         "Aktien",
-        "Sektoren",
-        "Gewinnschätzungen"
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-21T11:44:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmVLSTZqOFZPcWZaTUMxTjFlRXlfUWFiQTVQYldTRTdWTzFCcGFrbmRFckxhRzFxLU5vR0NQYnZxbl9iMHFFd1l3R0FOa09TU3hqSzhNRVNab1VQcU9OYTJRY0VuRVItTjJFbEtJakVtM3lnSDBDMVZUUTgtbXFVcXJSSmo3aENHOEd5X0o5TU5FeXZUM0pzQk1B?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-21T14:15:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "A Recession Signal That Preceded the Last 10 Downturns Is Close to Flashing Again. Here's What Investors Should Do Now",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-21T13:05:35+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1htc3RNUzNfcDFDQlBkRks4R3RVbmduYS1LV29pYy04RkZKczh3TDRUZzlsalpnbWpJZHJTWl9SYlBYUnZXTHJwZEc4dWJzUTV4WVBJcGVQaHZPT2xBUUFDemdSdmlrYUpOM3RndWUtM1JKb1RuUy1ENWpjcFZ4Q2tTc19HYnRoS2NEeE0zaHRKWlhJcGlDR0RLckc4NGU1SllmLTJZTldnekxtSDVSX3dFajBCQ3gtc3JRUUIyZ2RkYzdvZXN5WjJjTmtvTlNEUlp2RkFlREJ1cE50a3N3WTRXMGNiVHZST240amdvRzRDZw?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
       ]
     }
   ],
@@ -20770,9 +20784,10 @@
     {
       "id": "A",
       "title": "Basisszenario: stabile Marktphase",
-      "probability": 50,
+      "probability": 52,
       "summary": "Wachstum bleibt grundsätzlich intakt, während Belastungsfaktoren überschaubar bleiben.",
       "supportedBy": [
+        "Marktstress bleibt begrenzt",
         "Rezessionsrisiko wirkt noch nicht dominant",
         "Aktienmarkt zeigt bisher keine klare Eskalation",
         "Preisdruck ist erhöht, aber nicht extrem"
@@ -20787,7 +20802,7 @@
     {
       "id": "B",
       "title": "Zwischenszenario: erhöhte Vorsicht",
-      "probability": 29,
+      "probability": 28,
       "summary": "Das Umfeld wird anspruchsvoller. Stresssignale nehmen zu, ohne bereits ein klares Eskalationsbild zu erzeugen.",
       "supportedBy": [
         "Marktstress ist sichtbar erhöht",
@@ -20804,7 +20819,7 @@
     {
       "id": "C",
       "title": "Stressszenario: defensivere Marktphase",
-      "probability": 21,
+      "probability": 20,
       "summary": "Mehrere belastende Signale greifen gleichzeitig ineinander und erhöhen die Wahrscheinlichkeit einer klaren Risk-off-Phase.",
       "supportedBy": [],
       "probabilityChange": {
@@ -20818,13 +20833,13 @@
   "hero": {
     "phase": {
       "label": "Erhöhte Vorsicht",
-      "score": 38.0,
+      "score": 31.0,
       "summary": "Das Gesamtbild bleibt geordnet, zeigt aber mehr Spannungen als in einer ruhigen Normalphase.",
       "interpretation": "Der Fokus verschiebt sich von Routine hin zu erhöhter Aufmerksamkeit.",
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-21T04:55:26.689476+00:00",
+      "dataAsOf": "2026-12-21T17:44:22.983717+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
