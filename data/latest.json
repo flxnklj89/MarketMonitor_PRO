@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T23:59:28.535914+00:00",
+  "fetchedAt": "2026-12-25T05:45:40.918001+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -120,7 +120,7 @@
   "globalComposite": {
     "value": 42.7,
     "label": "Beobachten",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "regions": {
     "europe": {
@@ -20665,43 +20665,26 @@
     },
     {
       "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-24T17:29:29+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdHVRakZuTzcyS2lSSVVjREVGNWd5VHlaV3VZOWVxZFJnRUNhdjE5Nl96YnByYWZiVV8wNlR3UGRSWVlsRkpIbm5DV09USHNrX0dwZlFkU290bG5EU3RXbXhNT0tRX2VIODFjR05JdDhLc3pzU05uTDZkNmFDVDlIa01GX0xUSmtUczRVXzZlYWtETk81RlJRdWlabXQ1Yk1kejNicERPb1pqUTZVZUpUT2hFUGM2dkRzd2U0aXFremZlTjRuT0R2aXNEYXYwNF9kbUE?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-24T21:38:18+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
       "source": "Nasdaq",
-      "publishedAt": "2026-12-24T09:15:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcG5XMEYtSWhfMmJnWTkyTE1nbnZreWZMWGhHd1pCTnc3SjQ5V0NfNWFYck92WlNfSk1QTjhLcHRMVkI2UjI4cjJybXVLWm81UFlrTzJfVVppT2RMY0tUMFJ1dGQtM2RUUGxVTGdZWU5mWEV0YmdhTUZscjVfWDRQNl9oUFR5ZVhZak9xMlZvdHRqNUdQdC0yRQ?oc=5",
+      "publishedAt": "2026-12-24T17:40:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+      "source": "WSJ",
+      "publishedAt": "2026-12-24T18:42:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
@@ -20715,10 +20698,10 @@
       ]
     },
     {
-      "title": "US stocks rise to the finish of a second straight winning week",
-      "source": "Hartford Courant",
-      "publishedAt": "2026-12-24T18:47:58+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MUVJYMGVJb1dxMm1tcnhHa3oyNEIxZk5fZzBZaU9HY3NRR0VCdHFSYXF4MldzcmlTWWp3TmpTQk11TnBqa3N4azM0Qmp1V3psTTNuMUFfUGtfNFBiNC16UFIzNkk2U053c0NrQWNGaGhNQW8?oc=5",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-24T19:40:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
@@ -20729,6 +20712,23 @@
         "Aktien",
         "Anleihen",
         "Währungen"
+      ]
+    },
+    {
+      "title": "China’s central bank, securities watchdog vow coordination to stabilise market",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-24T11:49:37+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3ZJQS1GX01lRWtoaWYxZ2FkcF9rWVdZVHQ2NUhCYWJSZTJOaFRlUktYYWxhazhQMVFEcUU3SUNQYUJ2YlliMkdJV25MckthWWRudjNWNUhYMUF1QWxyZ3YwYXlXQ2Y3Vm04Q0JKLUYtS3lUWXp6ZVNsYU9pei1YaEhIS0I5SDh6eWdybEc0VFRHX1VpWEVOSWZPUTlMb0hacmY0S3BkWFhKWW8wTUEtNXYyVzlQRjZ6UVUyVUtHYkpzeDBmemozODExTGNtMktxU2U3ZXZqaTLSAdgBQVVfeXFMTUVGS1BRRnlVb0Q4UHhRRUZNMmRhb2Nvd0VOWGFYY2tHU3FPVmtPSUV4TXc2MlRKLXh6bDV6aFYydS0xYnhPcDRNeERPYlFFLVJoSF96Zy1VSTRKN2prVFNXSHRQOEdFSmQ5RW1PenlNRFJGRklCX1RrOVlzQmxnZ1ItVXN5OXVydi1TUnpxOEJNU2UzLU9CazY3N2owMlhBOUc5TFFjcUV2TVFwRFlfOGRvaW9BVnZyaFE3TnEyQm5UOEdiWUZmMjJ4QW1wUEdIOXZjM1hzMnFp?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
       ]
     }
   ],
@@ -20837,7 +20837,7 @@
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-24T23:59:28.535914+00:00",
+      "dataAsOf": "2026-12-25T05:45:40.918001+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
