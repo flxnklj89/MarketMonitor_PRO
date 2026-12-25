@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T05:45:40.918001+00:00",
+  "fetchedAt": "2026-12-25T15:35:02.173106+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -20646,28 +20646,28 @@
       ]
     },
     {
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
       "source": "Reuters",
-      "publishedAt": "2026-12-24T21:39:47+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "bucket": "Handel / Lieferketten",
-      "summary": "Die Meldung betrifft Zölle, Sanktionen oder Logistik. Das ist wichtig, weil solche Themen Preise, Margen und Verfügbarkeit von Vorprodukten beeinflussen.",
-      "impact": "Mittel bis hoch, wenn die Störung mehrere Branchen oder Länder betrifft.",
-      "probability": "Mittel, weil politische Schlagzeilen oft erst bestätigt werden müssen.",
-      "horizon": "Sofort bis mehrere Wochen.",
-      "priceEffect": "Besonders empfindlich reagieren Industrie, Transport, Rohstoffe, Inflationspreise und konjunktursensitive Aktien.",
+      "publishedAt": "2026-12-25T00:42:55+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
       "assets": [
-        "Industrieaktien",
-        "Rohstoffe",
-        "Inflation",
-        "Transport"
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
       ]
     },
     {
-      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-24T17:40:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
+      "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-24T21:58:29+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTV9QSjcybVA0ZnY4dm9fNkJ2MHhTMEktMDJrRk8zYkRWZkd3cXZpODY3VWlwcjFuMEJMWExFZG1NS3Z0cnFiRlVOb0pXMzhMdHY1TXJDUGRtSzZUMmhFb01EekNmU2lndzd4ZERqa1JvcWNYWW9hOXl1a1hmMktXQVQzQWhSRl9Lb3UyZ1l0ZVlKeWNoSTJ6NUpnZDRrQkFzbGEtX1o1bUdrZHNQMFlvbHo1Umk0UXNORWxHT18xOWRIMXhxRnhqaVIybWM2NjZkMjhjZlc2Y0VuS2M?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -20681,44 +20681,28 @@
       ]
     },
     {
-      "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-      "source": "WSJ",
-      "publishedAt": "2026-12-24T18:42:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
-      "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
-      ]
-    },
-    {
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
       "source": "Yahoo Finance",
-      "publishedAt": "2026-12-24T19:40:01+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "publishedAt": "2026-12-24T23:40:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjg0RVpneUIzSVdYRjhOMDc2ZlZOWTkyOHZCeUt4ZHN3WXdRd1ViV0VFMWlmSHlLNWtQLUwySVptRU5SZG1NZEQ2emQ4aEZuY0N2ekc2TDRaTGNqSm9fT1B5Z05NVHF1aXFvOGVOV2wya004MmRpSkt5RVUxdXlkb0xpRDNzX1M2SkRMSGNzMzdhQ051VnIta0hNUF9jaGk1by0ydjNiMVNCZw?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
       "assets": [
+        "Staatsanleihen",
         "Aktien",
-        "Anleihen",
-        "Währungen"
+        "US-Dollar",
+        "Gold"
       ]
     },
     {
-      "title": "China’s central bank, securities watchdog vow coordination to stabilise market",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-24T11:49:37+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3ZJQS1GX01lRWtoaWYxZ2FkcF9rWVdZVHQ2NUhCYWJSZTJOaFRlUktYYWxhazhQMVFEcUU3SUNQYUJ2YlliMkdJV25MckthWWRudjNWNUhYMUF1QWxyZ3YwYXlXQ2Y3Vm04Q0JKLUYtS3lUWXp6ZVNsYU9pei1YaEhIS0I5SDh6eWdybEc0VFRHX1VpWEVOSWZPUTlMb0hacmY0S3BkWFhKWW8wTUEtNXYyVzlQRjZ6UVUyVUtHYkpzeDBmemozODExTGNtMktxU2U3ZXZqaTLSAdgBQVVfeXFMTUVGS1BRRnlVb0Q4UHhRRUZNMmRhb2Nvd0VOWGFYY2tHU3FPVmtPSUV4TXc2MlRKLXh6bDV6aFYydS0xYnhPcDRNeERPYlFFLVJoSF96Zy1VSTRKN2prVFNXSHRQOEdFSmQ5RW1PenlNRFJGRklCX1RrOVlzQmxnZ1ItVXN5OXVydi1TUnpxOEJNU2UzLU9CazY3N2owMlhBOUc5TFFjcUV2TVFwRFlfOGRvaW9BVnZyaFE3TnEyQm5UOEdiWUZmMjJ4QW1wUEdIOXZjM1hzMnFp?oc=5",
+      "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+      "source": "CNBC",
+      "publishedAt": "2026-12-25T05:23:17+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJLSklFTkhlR1JCRVA2MW80YTZ1VTRWOVNMcURCMU9UcVBJWThaRTVURzNUUUtrbWM4a2RNQWhhYzYxdi1ZQTlCLUNmR3M0bVNNaWtZbkFvR3RpR0lXX3ZIOVFlUFljNHp1U2F3S2VPTnJfSWpraTBlMzZEeFktdnZYYno0MENTN0lsYjZBMHlSWm1Pb2E0QWdfX0ZMbjVaSnh4QjBVN0QyS20waTgyVl94eHVxN1ZGSHFOaHh1dEvSAcYBQVVfeXFMTnpNVUx1elM0WE91Rjg0UW5ZNWVOLTYxX0xCU0ljSUNWSXZybVZONjJCcVQ4Q1B6dlJ1VzkxdXJpVzMyTVprQmVPQ19feC1QbDVLcEN6UTYzNVFTdEx2ci1KQW9RaU5XOTN0ZmdvT2Q4eHh1R1ltcWRpRm9ibm9FUE1lcUN6V292OEZPLUp1ZmNRQ09zQWQzRDJJX1ZFNFM0VUNRYnNxT0Jhd0NWRy1nMFVUSW9CZWhaQkdyT3dUMFgydk1JWlZ3?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -20729,6 +20713,23 @@
         "Weltaktien",
         "Währungen",
         "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Stocks Rode an Earnings Boom in 2026. What’s Next?",
+      "source": "Morningstar",
+      "publishedAt": "2026-12-22T16:28:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDBFTVVrdG9IZ1d3WjJSRjB2X2RTOUpfSzhBVzBrN3o3REo0TXFkdmQxWTgzbWF1YXJVU3BuNXFCMUFwNHU2R0hkT09iYUNnR0psbC1SVFIxRXp0UWVEOVZYcTkzUFZNWVFxWjNaNzM2RC15dTdVeWd5VDZKNzVpckhQWnE1M00?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
+      "assets": [
+        "Aktien",
+        "Sektoren",
+        "Gewinnschätzungen"
       ]
     }
   ],
@@ -20837,7 +20838,7 @@
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-25T05:45:40.918001+00:00",
+      "dataAsOf": "2026-12-25T15:35:02.173106+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
