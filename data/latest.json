@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:10:41.425865+00:00",
+  "fetchedAt": "2026-12-29T22:05:05.028263+00:00",
   "meta": {
     "schemaVersion": "4.0-pro",
     "source": "FRED + Google News RSS",
@@ -28,7 +28,7 @@
     },
     "fedRate": {
       "value": 4.14,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate",
@@ -66,10 +66,10 @@
       }
     },
     "sp500": {
-      "ytd": 8.35,
+      "ytd": 8.17,
       "first": 6858.47,
-      "latest": 7430.93,
-      "date": "2026-12-24",
+      "latest": 7418.97,
+      "date": "2026-12-28",
       "cadence": "daily",
       "series": "SP500",
       "uiLabel": "S&P 500 seit Jahresbeginn",
@@ -98,11 +98,11 @@
     "tradeStress": {
       "value": 33,
       "label": "Entspannt",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 14.82,
+        "vix": 15.43,
         "brent": 93.05,
         "eurusd": 1.0711,
         "us10y": 5.04
@@ -127,7 +127,7 @@
       "name": "Europa",
       "score": 45.0,
       "label": "Beobachten",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
@@ -140,7 +140,7 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.75,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
@@ -221,18 +221,18 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7430.93,
-      "chg": 52.49,
-      "chgPct": 0.71,
+      "val": 7418.97,
+      "chg": -11.96,
+      "chgPct": -0.16,
       "unit": "",
       "dec": 2
     },
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 14.82,
-      "chg": -0.86,
-      "chgPct": -5.48,
+      "val": 15.43,
+      "chg": 0.61,
+      "chgPct": 4.12,
       "unit": "",
       "dec": 2
     },
@@ -249,8 +249,8 @@
       "label": "US 10Y",
       "icon": "📉",
       "val": 5.04,
-      "chg": 0.01,
-      "chgPct": 0.2,
+      "chg": 0.0,
+      "chgPct": 0.0,
       "unit": "%",
       "dec": 2
     },
@@ -6938,6 +6938,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 4.14
+      },
+      {
+        "date": "2026-12-28",
         "value": 4.14
       }
     ],
@@ -13671,6 +13675,10 @@
       {
         "date": "2026-12-24",
         "value": 7430.93
+      },
+      {
+        "date": "2026-12-28",
+        "value": 7418.97
       }
     ],
     "sentiment": [
@@ -20599,15 +20607,19 @@
       {
         "date": "2026-12-24",
         "value": 33
+      },
+      {
+        "date": "2026-12-28",
+        "value": 33
       }
     ]
   },
   "news": [
     {
-      "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-29T11:23:51+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+      "title": "Will the stock market crash at last in 2027?",
+      "source": "The Economist",
+      "publishedAt": "2026-12-29T17:53:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
@@ -20621,26 +20633,26 @@
       ]
     },
     {
-      "title": "Stocks rise as markets shrug off US attack on Cuba",
+      "title": "Stocks little changed in US, Europe a day after Cuba strike",
       "source": "Reuters",
-      "publishedAt": "2026-12-29T11:02:48+00:00",
+      "publishedAt": "2026-12-29T18:55:30+00:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
       "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
       ]
     },
     {
       "title": "Opinion | What lasting impacts did 2026 have on the economy? These five stand out.",
       "source": "The Washington Post",
-      "publishedAt": "2026-12-29T11:51:19+00:00",
+      "publishedAt": "2026-12-29T19:45:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUENTR2xkd3lDdW5UTmNrZjhnWTJwVUJlakJzRDlsOExRWEE5ejJHSnc3UWt2UUYtZTg1U2NuWEhkbXhEUGRPSm1naTNJT0g1MHJpMHJ0cUw5WF9LbDc4RHo0SWxtbGxzWTZlZzZMa2FCX0xreDYtS2NxTzNnbm41cGhjWndOWjdsaTNIalNOQ2xHNTRlTlo5eE4xeHRxSDJqQW5wRUZqZFlGcmRfZW5IYmVwVWQ?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
@@ -20655,10 +20667,27 @@
       ]
     },
     {
-      "title": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
+      "title": "1 AI Stock to Buy in January Before Its Earnings Double",
       "source": "The Motley Fool",
-      "publishedAt": "2026-12-29T09:06:02+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGJsMTBPYjlHeTNqdkh5QWE3ZGk0ZnFiUW5EdjhyTFg4UnJIM1AtUzdKa1FGRUZCZjNrbmsyOFJtXzctam8zNVFPcVh4dC01V3ZJMzNzRkNTYTB0clRyYlRpSk9mZ3NhOHhSSEhKa3p5Q3FvX281OXFzSE1MQTU5Y3hFNUJGQjY2TGtVaVNUOVVFdHMxQ3cwcTBNU25iZ25LZmtOUl9KUVRXTnM?oc=5",
+      "publishedAt": "2026-12-29T19:05:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFg5Q3FVNDBBZkJValJjUVZBUDBGOUNRVmN6alg2bDllLUY2cUxUYXFTVzdkNlQxeDFudHV0VjFrN0lacVhuTWFYNTktR1dwNDJkUHdLcmdhU2c1NkZEZVNHdjdHcGRJcktBWEsxanFrd2VPUk5qRG81RFRqajBGSVdmaWI0Z0xwWUVVOHhseDl6cWZTT1FCLTduVDQ3LUE?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
+      "assets": [
+        "Aktien",
+        "Sektoren",
+        "Gewinnschätzungen"
+      ]
+    },
+    {
+      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-29T14:28:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNoY3lMeHdEdE5jRm8wMDhkUDRRM2pxU2YzanRUT2xRbHVtY1hjY3I4T3JVWTZRakxiQVhlQl9ZaVdLWFg5ajg5OU1QbXFVY2JKSnFaRlVpTjMwejR3SGl3TkpaSk13UmdCZ3U1QlQ2UkxBNzlKQ3Q5R3NKQkNXMWp0WVJmUlZOTzk5QzNLZ2dYelc3NXVzZVZBbkg1TWQwWmMycXhEYlVjbVdlSFUyektLZUxJSHM?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
@@ -20669,23 +20698,6 @@
         "Aktien",
         "Anleihen",
         "Währungen"
-      ]
-    },
-    {
-      "title": "Market rescue or revival? China stocks face a critical 2027 test",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-28T23:00:10+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnBFanhvRzU2WmxGR0RvckliUW1pUFpOVXRKajJnYjRPaTZSbHBVT0pyNmxBTXZLM2tyTjRkb3lzYWhMZFFkQ0UyQ3lCNl9DNTVGQnZGS0FfNFFBVlNyUkRVY05EaEQ0bTdQWktELXhfUWJmdlJRS1E1U0FUVFI4VVR1Ny1yZ1o0Nzl2MGc0c1ZFS1RodGE1bWtWRlBTUFdGSk9Yb2p3VzRIWGd3dE1zMl9WUmk2MG5pVFpRMHF0ekZjOWVZSzVzYlVZTdIBywFBVV95cUxPendESWVOZlZGVkExLUJkTW9EbzlDNmFEcWhaNGRERm8zd2lKSU0zaW00Q1NNUTZ1ejlXN3ExbVZDQXU1b1dyWk43ZFIyZjR4bWJOMnFHWmpGLTBVYS1mMjhyeS1QX3hZQ0dUZEE2RWo4bXQzbzBDVDN5UlQyRlhtTDZFZUdpMnZRXy1JRFEzMmNXNU0yQ3VaSk9PN1FST3RJS2JnaUhiZy1ROXdMN0RnRjc1Yjg5a2lYbldrc3l2STZ5TERXZjBVUThaOA?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
       ]
     },
     {
@@ -20811,7 +20823,7 @@
       "actionMatrixKey": "caution"
     },
     "statusLine": {
-      "dataAsOf": "2026-12-29T12:10:41.425865+00:00",
+      "dataAsOf": "2026-12-29T22:05:05.028263+00:00",
       "updateCadence": "Gemischt: täglich bis jährlich",
       "systemNote": "Technische Meta-Informationen werden bewusst dezent gehalten."
     }
