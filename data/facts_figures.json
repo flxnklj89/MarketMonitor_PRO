@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:46:01.729827+00:00",
+  "generatedAt": "2026-12-30T15:55:18.649512+00:00",
   "meta": {
     "schemaVersion": "1.0",
     "sourceSummary": [
@@ -20,14 +20,14 @@
     },
     "vix": {
       "title": "Relativ ruhig",
-      "value": 15.4,
+      "value": 15.6,
       "unit": "",
       "tone": "l",
-      "status": "VIX bei 15.4. Unter dem langfristigen Durchschnitt von ~17–20."
+      "status": "VIX bei 15.6. Unter dem langfristigen Durchschnitt von ~17–20."
     },
     "breadth": {
-      "title": "66 % über 200T-Ø (Proxy)",
-      "value": 66,
+      "title": "65 % über 200T-Ø (Proxy)",
+      "value": 65,
       "unit": "%",
       "tone": "l",
       "status": "Näherungswert abgeleitet aus VIX-Niveau. Direktdaten nicht via FRED verfügbar."
@@ -484,9 +484,6 @@
           "value": 3.88
         },
         {
-          "value": 3.88
-        },
-        {
           "value": 3.89
         },
         {
@@ -509,6 +506,9 @@
         },
         {
           "value": 3.89
+        },
+        {
+          "value": 4.14
         },
         {
           "value": 4.14
@@ -668,7 +668,7 @@
     "title": "Crash Probability",
     "score": 8,
     "scoreLabel": "8 %",
-    "reason": "Stress 33/100, Rezessionsrisiko 1.2 %, VIX 15.4.",
+    "reason": "Stress 33/100, Rezessionsrisiko 1.2 %, VIX 15.6.",
     "interpretation": "Crash-Risiko derzeit begrenzt."
   },
   "timingQuality": {
@@ -3707,10 +3707,6 @@
     ],
     "vix": [
       {
-        "date": "2025-10-29",
-        "value": 16.92
-      },
-      {
         "date": "2025-10-30",
         "value": 16.91
       },
@@ -4905,6 +4901,10 @@
       {
         "date": "2026-12-28",
         "value": 15.43
+      },
+      {
+        "date": "2026-12-29",
+        "value": 15.55
       }
     ],
     "brent": [
@@ -6129,10 +6129,10 @@
       ]
     },
     {
-      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-30T01:20:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0hiSzVhOWNoUTIxU2xFekN1VFYybHBZTnVFQ2Q3dEpLSkFBZDA1dHM2SUs0LTgzaXZJdy02c0NQU2VZbHZ1YklDTWhKNzNaeUhpUXd2REVKbExIV2NwVTl5RE12aEcyaERQODkzdjUyRUw5ZXkxdUxuNFRwS3pEVW04Tm1TY01QU29udUJyMTZBNU1rQW9LZGxfZw?oc=5",
+      "title": "World stocks, dollar steady ahead of Fed minutes",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T13:07:36+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
       "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
@@ -6147,45 +6147,28 @@
       ]
     },
     {
-      "title": "Will the stock market crash at last in 2027?",
-      "source": "The Economist",
-      "publishedAt": "2026-12-29T17:53:05+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-30T01:31:29+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTliRlcyekN2dGJiYmJnb2xzY2N0ZFN4VnhtNG5teHlPcHdGY0x2SllSbGpBT1Q2Q3NGMkRDd1VKbnc3QmRDbjBYcGxIVUFsVnM2ck1UczFTbmpVQXk0WGFBSE1NY1BobFVTWC05WXRvb28tM2F4X2lRUjhkVHF6ajlhSjBadElhWXlWdU91UF91RXZha29UNk9MU3Q?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
       "assets": [
+        "Staatsanleihen",
         "Aktien",
-        "Anleihen",
-        "Währungen"
+        "US-Dollar",
+        "Gold"
       ]
     },
     {
-      "title": "Indian shares gain as oil prices ease",
-      "source": "Reuters",
-      "publishedAt": "2026-12-30T04:23:18+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
-      "bucket": "Energie / Inflation",
-      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
-      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
-      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
-      "horizon": "Sofort bis einige Wochen.",
-      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
-      "assets": [
-        "Öl",
-        "Energieaktien",
-        "Inflation",
-        "Staatsanleihen"
-      ]
-    },
-    {
-      "title": "China pushes powerful SOEs to take greater role in stabilising stock market",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-30T01:02:34+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTVRZzJMclNNdU9uN1J1Zkh0Q2JYb012VEV3cnprQlNrZEU5emstamhadzlEZ2VYd241SFhuY3p0MkFLdExyTUdPZk5oSlFIQU40SVFlY2Y2Z2JJR2ZRVGpLZlpXN0ktVUhQalYtMDRFdThSQ2xOVDhzNGtFVUdCNXF6UnMxMVA0U2RTVkRSaHFZVzhpTHpKT25MNE5rcmd4eG1JWWJRY0lsQ2tBWnE5MWFMcjJ4Mk93YmNNNHVTRTlyY3UxR2UzenZYRdIBywFBVV95cUxNaFFkWHowMnV3TGVUby1zVmRuTDItOTRfaV9ucVdLTmExRi1CQkNuVFFCV2dpb3VlY3cwcXEwZURaWldBSjQwZmhNSTZrUmFtRkJzTFk1YkV5VWlpaXRFNGdrSDNZM2RWaDRodjAxeGZfUnVlTjc3VFFXVWY3M05yRE9OUDZscnk4b0ZReDBxRXhzdTNpRXlrWUtPMUVHbWRsNGRuTUZNc1k2RENOWnQyNVhVdlJ6SmticW0wM1lreHk2NE5Gc3BGUWZYWQ?oc=5",
+      "title": "Worst Fall In 2 Decades: What Triggered China's Stock Market Rout?",
+      "source": "NDTV",
+      "publishedAt": "2026-12-30T08:55:06+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2xUbTBtTVZSMEpBcllpdVJDZzlnaUdKcnpMXzRYdmJoNUE3dkR0bWxNbVNrblA1UlpnUUIyVGhqU244Z293SjRpbHZpbHZDVl84c3pjYjZyTUFmNVRMbEozTjNDd3JKUDNkdXlRbXBDWkt3aE1INVN2UXdlV2JjQ0FvUk1GREdobzJnVTNvaVN0MWhMNzIzc3ZCX2QxSEJqdDRlS1RERG5FbldLaDVTd1duVjctTm5sMnNPQkFWY3AybTTSAcsBQVVfeXFMTUtvVTQ0Ukd6QkdrdXhzRHB1N1J5UThKcUV4RlpYckY0Wm9IenNYdWhOUTJaR3B4Z0FOUjEwVWVnMlhGS2ZLVTdJa28tSEpsdmk1MFpzRk16dm84SFNEblhuOW1wZ21ZQVNNaENNNk9uUG03QVlOTlZSR1V1aFMtYVFHWjlBcEpoLWZoY3FnT25BX2M2QXFjeUVzOGZaMmtlcjBXUDZxam5jMWhacmJ2SThrSnpqdTFieFZWd1pTWlRNbVV4UEtxbkQyT00?oc=5",
       "bucket": "Globales Wachstum",
       "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
       "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
@@ -6199,21 +6182,38 @@
       ]
     },
     {
-      "title": "Tourmaline Oil Corp. stock rises Tuesday, outperforms market",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T21:35:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUUhUR195cDRhYmJIcVp5cUxibG9RNHVyTWJzdGFhaFZsNktOM285S1hnUVE0WTNadG9Ub0s3M1NlUnRjNjlkRTh4aUxxa2FKTG4tVUw1a1VlOVdPR3NPVlBtYnlKY2YzZTFlNTRPZ0tjYXpmeHFQZ2Rob2ZiQlFHdXlESFNIZDY2TEZNSElmMXBtMVMtN21kZTVsLVdPV29yNUZIVnRZaWpybzNId2FxT1k4QnpWWVZOV3dFVkhDd1BxMkRJZ1hzYldqNlRSSV92ZXc?oc=5",
-      "bucket": "Energie / Inflation",
-      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
-      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
-      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
-      "horizon": "Sofort bis einige Wochen.",
-      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
+      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-30T14:34:48+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
       "assets": [
-        "Öl",
-        "Energieaktien",
-        "Inflation",
-        "Staatsanleihen"
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "Stock market recap: Intel eyes $20B in China AI chip sales as Nvidia pauses shipments | Dec 29, 2026",
+      "source": "MSN",
+      "publishedAt": "2026-12-30T09:11:15+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVYQThCN25HR3pfS2pZZVVsbVRSb0loeDBBVDBkWGpnektmZEVWOGY1ZFBiNTdUaUR2bHFvTEhXZ3M1bHRLWm5KelU2T3J5aFpFSnV2Ym1SWEZudnVaOEx2Ry1GUVRVNkMyR2xvWC1oVWRVQmVmRTB1WldmRHAyY3Z2ZjRnWGdlNGtOS05xdnhwTjhkLXFHZlNsSUdXWHpfMWFHVkdHSkJZYWxlLUMxSzh4el96dDBteVpDY3NyMGJyZ1hKX3BkeXlxam8yZTRSSEZ3VVg5b0dHRWFueVJTS0FSZWY?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
       ]
     }
   ]
