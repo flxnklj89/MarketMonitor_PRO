@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:17:43.240780+00:00",
+  "generatedAt": "2027-01-01T12:24:04.774946+00:00",
   "meta": {
     "schemaVersion": "1.0",
     "sourceSummary": [
@@ -43,10 +43,10 @@
   "technicalTriggers": [
     {
       "label": "50T vs. 200T",
-      "value": -2.3,
+      "value": -2.5,
       "unit": "%",
       "tone": "h",
-      "status": "50T liegt bei -2.3 % gegenüber dem 200T. Schlusskurs 24730, 50T 24767, 200T 25360. NASDAQ Composite (Fallback) unter 200T-Durchschnitt (25360). Längerfristiger Trendbruch.",
+      "status": "50T liegt bei -2.5 % gegenüber dem 200T. Schlusskurs 24493, 50T 24728, 200T 25370. NASDAQ Composite (Fallback) unter 200T-Durchschnitt (25370). Längerfristiger Trendbruch.",
       "history": [],
       "fallback": {
         "label": "Fallback: NASDAQ Composite",
@@ -56,10 +56,10 @@
     },
     {
       "label": "RSI (14)",
-      "value": 52.1,
+      "value": 49.3,
       "unit": "",
       "tone": "m",
-      "status": "RSI (14) bei 52.1. Kein Extremniveau in beide Richtungen.",
+      "status": "RSI (14) bei 49.3. Kein Extremniveau in beide Richtungen.",
       "history": [],
       "fallback": {
         "label": "Fallback: NASDAQ Composite",
@@ -69,10 +69,10 @@
     },
     {
       "label": "Drawdown vom Hoch",
-      "value": -10.4,
+      "value": -11.3,
       "unit": "%",
       "tone": "h",
-      "status": "-10.4 % vom Hoch. Spürbare Korrektur.",
+      "status": "-11.3 % vom Hoch. Spürbare Korrektur.",
       "history": []
     }
   ],
@@ -702,12 +702,6 @@
   "charts": {
     "chartLabel": "NASDAQ Composite",
     "qqq": [
-      {
-        "date": "2025-10-21",
-        "close": 22953.67,
-        "ma50": 22172.06,
-        "ma200": 19833.75
-      },
       {
         "date": "2025-10-22",
         "close": 22740.4,
@@ -2501,13 +2495,15 @@
         "close": 24729.82,
         "ma50": 24766.86,
         "ma200": 25359.61
+      },
+      {
+        "date": "2026-12-31",
+        "close": 24493.17,
+        "ma50": 24728.23,
+        "ma200": 25369.68
       }
     ],
     "rsi": [
-      {
-        "date": "2025-10-21",
-        "value": 58.8
-      },
       {
         "date": "2025-10-22",
         "value": 53.8
@@ -3703,6 +3699,10 @@
       {
         "date": "2026-12-30",
         "value": 52.1
+      },
+      {
+        "date": "2026-12-31",
+        "value": 49.3
       }
     ],
     "vix": [
@@ -6130,28 +6130,10 @@
       ]
     },
     {
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "source": "WSJ",
-      "publishedAt": "2026-12-31T20:09:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-      "bucket": "Energie / Inflation",
-      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
-      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
-      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
-      "horizon": "Sofort bis einige Wochen.",
-      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
-      "assets": [
-        "Öl",
-        "Energieaktien",
-        "Inflation",
-        "Staatsanleihen"
-      ]
-    },
-    {
-      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-31T21:31:26+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+      "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+      "source": "Reuters",
+      "publishedAt": "2027-01-01T10:28:34+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
       "bucket": "Energie / Inflation",
       "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
       "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
@@ -6184,27 +6166,45 @@
       ]
     },
     {
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T21:32:04+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "bucket": "Marktkontext",
-      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
-      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
-      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
-      "horizon": "Kurzfristig bis einige Tage.",
-      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-31T21:31:26+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+      "bucket": "Energie / Inflation",
+      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
+      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
+      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
+      "horizon": "Sofort bis einige Wochen.",
+      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
       "assets": [
-        "Aktien",
-        "Anleihen",
-        "Währungen"
+        "Öl",
+        "Energieaktien",
+        "Inflation",
+        "Staatsanleihen"
       ]
     },
     {
-      "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-      "source": "CNN",
-      "publishedAt": "2026-12-31T22:30:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
+      "title": "China’s stocks lag global markets despite $150 billion rescue",
+      "source": "Korea JoongAng Daily",
+      "publishedAt": "2027-01-01T11:05:04+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanZpUnUxdWF5YmJicTVFSi1yLUF6REtOcjV2RE15VUdTcFFBeGFhSWNTNXZJRjBfemVqUzJoNHMyYXVUaDBGRVgxMzlnNVkwZWFsWUJhSWZaa21TV2RfUnpmQk1ZMUg1NzNKOS1rWjI3ejRpY0s0anhTNFRVOFZJRmlkTEpYUU1RWVRxUDdlamkyaTc4cjZNeWtlVG5oQU4xTmtVcnJmaWpJQW82YWc?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "source": "The Guardian",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
       "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
